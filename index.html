@@ -868,7 +868,10 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
           <input type="search" id="food-search" placeholder="輸入：飛驒牛、蝦仙貝、鰻魚、早市…">
         </div>
       </div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--on-surface-variant);margin-bottom:4px">📍 依地點區域篩選：</div>
       <div class="pill-row" id="food-area-pills"></div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--on-surface-variant);margin-bottom:4px">🏷️ 依料理／伴手禮類型快選：</div>
+      <div class="pill-row" id="food-tag-pills"></div>
       <div class="card-grid" id="food-cards-grid"></div>
     </div>
   </section>
@@ -1353,33 +1356,33 @@ window.TRIP_DATA = {
   ],
 
   FOODS: [
-    { id:'f01', name:'矢場とん 名古屋站エスカ店', area:'名古屋', cat:'味噌豬排', day:1, note:'鐵板濃郁八丁味噌豬排，D1 首夜必吃', lat:35.17040, lng:136.88050 },
-    { id:'f02', name:'喫茶店 KAKO 花車本店', area:'名古屋', cat:'早餐喫茶', day:2, note:'距 Nikko Style Nagoya 步行 3 分！香緹鮮奶油＋紅豆＋四種果醬厚片', lat:35.17010, lng:136.89020 },
-    { id:'f03', name:'あつた蓬莱軒 神宮店', area:'名古屋', cat:'鰻魚飯三吃', day:2, note:'創業 150 年ひつまぶし炭火香第一名', lat:35.12550, lng:136.90980 },
-    { id:'f04', name:'世界の山ちゃん 榮店', area:'名古屋', cat:'胡椒手羽先', day:3, note:'幻之胡椒脆皮雞翅，配生啤最對味', lat:35.16820, lng:136.90890 },
-    { id:'f05', name:'麵家 獅子丸（名站）', area:'名古屋', cat:'雞白湯拉麵', day:7, note:'伊勢龍蝦湯＆松露風味人氣排隊店', lat:35.17180, lng:136.87940 },
-    { id:'f06', name:'味仙 矢場店', area:'名古屋', cat:'台灣拉麵', day:8, note:'名古屋靈魂中華料理，必點青菜炒蒜與微辣拉麵', lat:35.16360, lng:136.90680 },
-    { id:'f07', name:'黑豚屋 らむちぃ（大須）', area:'名古屋', cat:'味噌豬排', day:8, note:'D8 晚餐！滿山滿谷鮮切青蔥絲配酥脆豬排', lat:35.16120, lng:136.90620 },
-    { id:'f08', name:'HARBS 榮本店', area:'名古屋', cat:'水果千層蛋糕', day:4, note:'發源於名古屋！分量超大又新鮮的水果千層', lat:35.17190, lng:136.90910 },
-    { id:'f09', name:'宮きしめん 神宮店', area:'名古屋', cat:'寬扁麵', day:8, note:'熱田神宮森林露天座位吸溜寬扁柴魚烏龍麵', lat:35.12820, lng:136.90840 },
-    { id:'f10', name:'まるや本店 名站店', area:'名古屋', cat:'鰻魚飯三吃', day:7, note:'名鐵百貨內免遠跑即可享用的高水準鰻魚飯', lat:35.16990, lng:136.88320 },
-    { id:'f11', name:'ÉCHIRÉ 艾許奶油（高島屋 1F）', area:'名古屋', cat:'伴手禮甜點', day:7, note:'名古屋限定！法國 AOP 發酵奶油餅乾＆費南雪', lat:35.17145, lng:136.88255 },
-    { id:'f12', name:'コンパル（Konparu）大須本店', area:'名古屋', cat:'炸蝦三明治', day:8, note:'老派昭和喫茶，現炸大蝦高麗菜三明治絕配', lat:35.16020, lng:136.90220 },
-    { id:'f13', name:'熊貓商店（名古屋金山酒店旁）', area:'名古屋', cat:'深夜居酒屋', day:7, note:'開到凌晨 2 點！住金山酒店宵夜首選脆皮煎餃', lat:35.14320, lng:136.90190 },
-    { id:'f14', name:'味蔵天国（JA 全農直營）', area:'高山・新穗高・古川', cat:'A5 飛驒牛燒肉', day:5, note:'D5 生日大餐！厚切飛驒牛CP值天花板', lat:36.14220, lng:137.25080 },
-    { id:'f15', name:'麺屋しらかわ（高山）', area:'高山・新穗高・古川', cat:'高山拉麵', day:6, note:'黑胡椒醬油細捲麵，雪夜暖胃排隊名店', lat:36.14390, lng:137.25540 },
-    { id:'f16', name:'坂口屋 / こって牛（上三之町）', area:'高山・新穗高・古川', cat:'飛驒牛握壽司', day:5, note:'A5 炙燒握壽司放仙貝盤上連盤子一起吃', lat:36.14210, lng:137.25980 },
-    { id:'f17', name:'宮川朝市 飛驒牛肉包＆花生糖', area:'高山・新穗高・古川', cat:'早市小吃', day:7, note:'D7 早起 350m 河岸散步吃肉包、買無添加花生糖', lat:36.14490, lng:137.25790 },
-    { id:'f18', name:'喫茶 バグパイプ（Bagpipe）', area:'高山・新穗高・古川', cat:'復古喫茶', day:5, note:'老街旁溫暖咖啡館，歇腳避寒喝手沖', lat:36.14150, lng:137.25880 },
-    { id:'f19', name:'西穗高口 山頂咖啡廳', area:'高山・新穗高・古川', cat:'雪峰熱飲', day:6, note:'2,156m 雪嶺看阿爾卑斯喝熱可可＆可頌', lat:36.28450, lng:137.58920 },
-    { id:'f20', name:'平湯之森 食事處 もみの木', area:'高山・新穗高・古川', cat:'泡湯定食', day:6, note:'泡完露天溫泉吃飛驒牛朴葉味噌定食', lat:36.18890, lng:137.54990 },
-    { id:'f21', name:'大福や（飛驒古川）', area:'高山・新穗高・古川', cat:'在地麵食', day:7, note:'古川白壁街暖心蕎麥麵與五平餅', lat:36.23610, lng:137.18820 },
-    { id:'f22', name:'本町通 五平餅＆醬油烤丸子', area:'犬山・岐阜', cat:'江戶茶點', day:2, note:'犬山城下町邊走邊吃刷滿赤味噌的五平餅', lat:35.38210, lng:136.94030 },
-    { id:'f23', name:'牛太郎 握壽司（犬山）', area:'犬山・岐阜', cat:'高CP壽司', day:2, note:'城下町超人氣實惠現握壽司', lat:35.38120, lng:136.94050 },
-    { id:'f24', name:'如庵茶室 抹茶＆季節和菓子', area:'犬山・岐阜', cat:'國寶茶點', day:2, note:'在有樂苑靜謐庭園細品正宗抹茶配和菓子', lat:35.38690, lng:136.94420 },
-    { id:'f25', name:'川原町 泉屋（長良川香魚）', area:'犬山・岐阜', cat:'岐阜鄉土菜', day:8, note:'D8 岐阜必吃！炭烤香魚與香魚拉麵風味絕佳', lat:35.43570, lng:136.77460 },
-    { id:'f26', name:'えびせんべいの里（中部機場 4F）', area:'常滑・機場', cat:'必買伴手禮', day:9, note:'回國當天必扛綜合蝦仙貝，試吃超大方', lat:34.85880, lng:136.81290 },
-    { id:'f27', name:'雞三和 名古屋雞親子丼（中部機場 4F）', area:'常滑・機場', cat:'機場正餐', day:9, note:'彈牙名古屋コーチン地雞搭滑嫩半熟蛋汁，附梅干雞湯', lat:34.85860, lng:136.81260 }
+    { id:'f01', name:'矢場とん 名古屋站エスカ店', area:'名古屋', cat:'味噌豬排', tags:['味噌豬排','名古屋名物'], day:1, note:'鐵板濃郁八丁味噌豬排，D1 首夜必吃', lat:35.17040, lng:136.88050 },
+    { id:'f02', name:'喫茶店 KAKO 花車本店', area:'名古屋', cat:'早餐喫茶', tags:['甜點喫茶','名古屋名物'], day:2, note:'距 Nikko Style Nagoya 步行 3 分！香緹鮮奶油＋紅豆＋四種果醬厚片', lat:35.17010, lng:136.89020 },
+    { id:'f03', name:'あつた蓬莱軒 神宮店', area:'名古屋', cat:'鰻魚飯三吃', tags:['鰻魚飯','名古屋名物'], day:2, note:'創業 150 年ひつまぶし炭火香第一名', lat:35.12550, lng:136.90980 },
+    { id:'f04', name:'世界の山ちゃん 榮店', area:'名古屋', cat:'胡椒手羽先', tags:['居酒屋・小吃','名古屋名物'], day:3, note:'幻之胡椒脆皮雞翅，配生啤最對味', lat:35.16820, lng:136.90890 },
+    { id:'f05', name:'麵家 獅子丸（名站）', area:'名古屋', cat:'雞白湯拉麵', tags:['拉麵'], day:7, note:'伊勢龍蝦湯＆松露風味人氣排隊店', lat:35.17180, lng:136.87940 },
+    { id:'f06', name:'味仙 矢場店', area:'名古屋', cat:'台灣拉麵', tags:['拉麵','名古屋名物'], day:8, note:'名古屋靈魂中華料理，必點青菜炒蒜與微辣拉麵', lat:35.16360, lng:136.90680 },
+    { id:'f07', name:'黑豚屋 らむちぃ（大須）', area:'名古屋', cat:'味噌豬排', tags:['味噌豬排','名古屋名物'], day:8, note:'D8 晚餐！滿山滿谷鮮切青蔥絲配酥脆豬排', lat:35.16120, lng:136.90620 },
+    { id:'f08', name:'HARBS 榮本店', area:'名古屋', cat:'水果千層蛋糕', tags:['甜點喫茶','名古屋名物'], day:4, note:'發源於名古屋！分量超大又新鮮的水果千層', lat:35.17190, lng:136.90910 },
+    { id:'f09', name:'宮きしめん 神宮店', area:'名古屋', cat:'寬扁麵', tags:['拉麵','名古屋名物'], day:8, note:'熱田神宮森林露天座位吸溜寬扁柴魚烏龍麵', lat:35.12820, lng:136.90840 },
+    { id:'f10', name:'まるや本店 名站店', area:'名古屋', cat:'鰻魚飯三吃', tags:['鰻魚飯','名古屋名物'], day:7, note:'名鐵百貨內免遠跑即可享用的高水準鰻魚飯', lat:35.16990, lng:136.88320 },
+    { id:'f11', name:'ÉCHIRÉ 艾許奶油（高島屋 1F）', area:'名古屋', cat:'伴手禮甜點', tags:['甜點喫茶','伴手禮'], day:7, note:'名古屋限定！法國 AOP 發酵奶油餅乾＆費南雪', lat:35.17145, lng:136.88255 },
+    { id:'f12', name:'コンパル（Konparu）大須本店', area:'名古屋', cat:'炸蝦三明治', tags:['甜點喫茶','名古屋名物'], day:8, note:'老派昭和喫茶，現炸大蝦高麗菜三明治絕配', lat:35.16020, lng:136.90220 },
+    { id:'f13', name:'熊貓商店（名古屋金山酒店旁）', area:'名古屋', cat:'深夜居酒屋', tags:['居酒屋・小吃'], day:7, note:'開到凌晨 2 點！住金山酒店宵夜首選脆皮煎餃', lat:35.14320, lng:136.90190 },
+    { id:'f14', name:'味蔵天国（JA 全農直營）', area:'高山・新穗高・古川', cat:'A5 飛驒牛燒肉', tags:['燒肉','飛驒牛'], day:5, note:'D5 生日大餐！厚切飛驒牛CP值天花板', lat:36.14220, lng:137.25080 },
+    { id:'f15', name:'麺屋しらかわ（高山）', area:'高山・新穗高・古川', cat:'高山拉麵', tags:['拉麵'], day:6, note:'黑胡椒醬油細捲麵，雪夜暖胃排隊名店', lat:36.14390, lng:137.25540 },
+    { id:'f16', name:'坂口屋 / こって牛（上三之町）', area:'高山・新穗高・古川', cat:'飛驒牛握壽司', tags:['壽司海鮮','飛驒牛'], day:5, note:'A5 炙燒握壽司放仙貝盤上連盤子一起吃', lat:36.14210, lng:137.25980 },
+    { id:'f17', name:'宮川朝市 飛驒牛肉包＆花生糖', area:'高山・新穗高・古川', cat:'早市小吃', tags:['居酒屋・小吃','飛驒牛','伴手禮'], day:7, note:'D7 早起 350m 河岸散步吃肉包、買無添加花生糖', lat:36.14490, lng:137.25790 },
+    { id:'f18', name:'喫茶 バグパイプ（Bagpipe）', area:'高山・新穗高・古川', cat:'復古喫茶', tags:['甜點喫茶'], day:5, note:'老街旁溫暖咖啡館，歇腳避寒喝手沖', lat:36.14150, lng:137.25880 },
+    { id:'f19', name:'西穗高口 山頂咖啡廳', area:'高山・新穗高・古川', cat:'雪峰熱飲', tags:['甜點喫茶'], day:6, note:'2,156m 雪嶺看阿爾卑斯喝熱可可＆可頌', lat:36.28450, lng:137.58920 },
+    { id:'f20', name:'平湯之森 食事處 もみの木', area:'高山・新穗高・古川', cat:'泡湯定食', tags:['燒肉','飛驒牛'], day:6, note:'泡完露天溫泉吃飛驒牛朴葉味噌定食', lat:36.18890, lng:137.54990 },
+    { id:'f21', name:'大福や（飛驒古川）', area:'高山・新穗高・古川', cat:'在地麵食', tags:['拉麵','居酒屋・小吃'], day:7, note:'古川白壁街暖心蕎麥麵與五平餅', lat:36.23610, lng:137.18820 },
+    { id:'f22', name:'本町通 五平餅＆醬油烤丸子', area:'犬山・岐阜', cat:'江戶茶點', tags:['甜點喫茶','居酒屋・小吃'], day:2, note:'犬山城下町邊走邊吃刷滿赤味噌的五平餅', lat:35.38210, lng:136.94030 },
+    { id:'f23', name:'牛太郎 握壽司（犬山）', area:'犬山・岐阜', cat:'高CP壽司', tags:['壽司海鮮','飛驒牛'], day:2, note:'城下町超人氣實惠現握壽司', lat:35.38120, lng:136.94050 },
+    { id:'f24', name:'如庵茶室 抹茶＆季節和菓子', area:'犬山・岐阜', cat:'國寶茶點', tags:['甜點喫茶'], day:2, note:'在有樂苑靜謐庭園細品正宗抹茶配和菓子', lat:35.38690, lng:136.94420 },
+    { id:'f25', name:'川原町 泉屋（長良川香魚）', area:'犬山・岐阜', cat:'岐阜鄉土菜', tags:['壽司海鮮','拉麵'], day:8, note:'D8 岐阜必吃！炭烤香魚與香魚拉麵風味絕佳', lat:35.43570, lng:136.77460 },
+    { id:'f26', name:'えびせんべいの里（中部機場 4F）', area:'常滑・機場', cat:'必買伴手禮', tags:['伴手禮','名古屋名物'], day:9, note:'回國當天必扛綜合蝦仙貝，試吃超大方', lat:34.85880, lng:136.81290 },
+    { id:'f27', name:'雞三和 名古屋雞親子丼（中部機場 4F）', area:'常滑・機場', cat:'機場正餐', tags:['名古屋名物','居酒屋・小吃'], day:9, note:'彈牙名古屋コーチン地雞搭滑嫩半熟蛋汁，附梅干雞湯', lat:34.85860, lng:136.81260 }
   ],
 
   LORES: [
@@ -1759,6 +1762,7 @@ let currentZoom = 100;
 let currentZoomMode = 'plan';
 let budgetSub = 'calc';
 let foodArea = '全部';
+let foodTag = '全部';
 let foodQuery = '';
 let jpCat = '全部';
 let calcTaxRate = 0.10;
@@ -1821,17 +1825,17 @@ function buildGoogleMapsPlaceUrl(name, lat, lng) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(name)}`;
 }
 
-/* -------------------- 5. 雙面板 SVG 地圖引擎 -------------------- */
+/* -------------------- 5. 雙面板 SVG 地圖引擎（規劃版 + V8.8 實際足跡動態投影版） -------------------- */
 function buildTripMapSvg(prefix) {
   const pts = [
-    { d:1, x:240, y:365, cx:608, cy:248, lbl:'D1 Nikko Style' },
+    { d:1, x:240, y:365, cx:595, cy:240, lbl:'D1 Nikko' },
     { d:2, x:258, y:315, cx:null, cy:null, lbl:'D2 犬山' },
-    { d:3, x:248, y:360, cx:655, cy:155, lbl:'D3 名古屋城' },
-    { d:4, x:242, y:352, cx:685, cy:238, lbl:'D4 鐵塔飯店' },
-    { d:5, x:325, y:155, cx:null, cy:null, lbl:'D5 🎂高山慶生', pulse:true },
-    { d:6, x:398, y:118, cx:null, cy:null, lbl:'D6 新穗高雪山' },
-    { d:7, x:305, y:125, cx:668, cy:334, lbl:'D7 古川→金山宿' },
-    { d:8, x:220, y:305, cx:670, cy:378, lbl:'D8 熱田/岐阜/大須' },
+    { d:3, x:245, y:352, cx:663, cy:146, lbl:'D3 名城/德川' },
+    { d:4, x:248, y:360, cx:685, cy:238, lbl:'D4 鐵塔宿' },
+    { d:5, x:325, y:155, cx:null, cy:null, lbl:'D5 🎂高山' },
+    { d:6, x:398, y:118, cx:null, cy:null, lbl:'D6 新穗高', pulse:true },
+    { d:7, x:305, y:125, cx:670, cy:346, lbl:'D7 古川→金山' },
+    { d:8, x:220, y:305, cx:668, cy:276, lbl:'D8 岐阜→三輪' },
     { d:9, x:212, y:438, cx:null, cy:null, lbl:'D9 NGO/常滑' }
   ];
   let nodesHtml = '';
@@ -1860,7 +1864,7 @@ function buildTripMapSvg(prefix) {
     <rect x="12" y="16" width="434" height="498" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
     <rect x="458" y="16" width="410" height="498" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
     <text x="24" y="36" font-size="12" font-weight="700" fill="var(--primary)">廣域 1:1 規劃路線（NGO ⇄ 名古屋 ⇄ 飛驒新穗高）</text>
-    <text x="470" y="36" font-size="12" font-weight="700" fill="var(--primary)">名古屋市區 14× 放大圖（Nikko・榮鐵塔・金山酒店・熱田）</text>
+    <text x="470" y="36" font-size="12" font-weight="700" fill="var(--primary)">名古屋市區 14× 放大圖（名站・榮・大須・金山・熱田）</text>
     <path d="M12,410 Q140,390 220,455 L260,514 L12,514 Z" fill="var(--primary-container)" opacity="0.7"/>
     <text x="58" y="476" font-size="11" fill="var(--primary)" font-weight="700">伊勢灣</text>
     <polygon points="350,95 385,48 422,95" fill="var(--surface-container-high)" stroke="var(--outline)"/>
@@ -1877,10 +1881,10 @@ function buildTripMapSvg(prefix) {
     <text x="675" y="380" text-anchor="middle" font-size="10" fill="var(--secondary)" font-weight="700">熱田神宮森</text>
     <line x1="560" y1="240" x2="770" y2="240" stroke="var(--outline)" stroke-width="3" opacity="0.6"/>
     <line x1="670" y1="145" x2="670" y2="410" stroke="var(--secondary)" stroke-width="2" stroke-dasharray="5 4"/>
-    <text x="580" y="268" font-size="10" fill="var(--on-surface-variant)">Nikko Style・名站</text>
+    <text x="580" y="264" font-size="10" fill="var(--on-surface-variant)">名站・Nikko Style</text>
     <text x="688" y="256" font-size="10" fill="var(--on-surface-variant)">榮鐵塔・綠洲21</text>
     <text x="676" y="294" font-size="10" fill="var(--accent-vermilion)" font-weight="700">三輪神社・大須</text>
-    <text x="674" y="342" font-size="10" fill="var(--primary)" font-weight="700">名古屋金山酒店</text>
+    <text x="674" y="346" font-size="10" fill="var(--primary)" font-weight="700">金山酒店樞紐</text>
     <line x1="24" y1="504" x2="94" y2="504" stroke="var(--on-surface)" stroke-width="2"/>
     <text x="59" y="499" text-anchor="middle" font-size="9" fill="var(--on-surface)">20 km</text>
     <line x1="780" y1="504" x2="850" y2="504" stroke="var(--on-surface)" stroke-width="2"/>
@@ -2156,7 +2160,7 @@ function renderItinerary() {
   if (dObj.day === 6) {
     html += `<div class="card" style="margin-top:var(--space-sm);background:var(--surface-container)">
       <div class="topbar-group" style="justify-content:space-between">
-        <strong>🏔️ 新穗高 2,156m 雪山日：雙軌應變模式</strong>
+        <strong>🏔️ 新穗高纜車天氣應變：雙軌備案切換</strong>
         <div class="topbar-group">
           <button type="button" class="pill ${STATE.day5Mode==='planA'?'active':''}" data-action="set-d5-mode" data-mode="planA">Plan A：新穗高 2,156m</button>
           <button type="button" class="pill vermilion ${STATE.day5Mode==='planB'?'active':''}" data-action="set-d5-mode" data-mode="planB">Plan B：強風停駛備案</button>
@@ -2200,7 +2204,6 @@ function renderItinerary() {
   host.innerHTML = html;
 }
 
-/* 實際足跡頁面渲染 */
 function buildGoogleMapsRouteUrl(ptsSlice) {
   if (ptsSlice.length === 1) {
     return buildGoogleMapsPlaceUrl(ptsSlice[0].name, ptsSlice[0].lat, ptsSlice[0].lng);
@@ -2361,7 +2364,6 @@ function renderTransport() {
   }
 }
 
-/* ==================== 防重疊甘特圖住宿時間軸引擎 ==================== */
 const NIGHT_META = [
   { n:1, day:1, date:'2/20(六)' }, { n:2, day:2, date:'2/21(日)' },
   { n:3, day:3, date:'2/22(一)' }, { n:4, day:4, date:'2/23(二)' },
@@ -2507,7 +2509,7 @@ function renderHotels() {
     }).join('');
 
     gWrap.innerHTML = `<div class="gantt-board">
-      <div class="gantt-header"><div class="gantt-col-head"><strong>實訂住宿區間</strong><span>共 8 晚</span></div>${headerCells}</div>
+      <div class="gantt-header"><div class="gantt-col-head"><strong>住宿區間</strong><span>共 8 晚</span></div>${headerCells}</div>
       ${rowsHtml || '<p style="padding:8px">目前無住宿區間，請由下方新增。</p>'}
       <div class="gantt-gap-strip"><div style="font-size:0.75rem;font-weight:700;color:var(--on-surface-variant);display:flex;align-items:center">每日過夜狀態：</div>${nightStatusCells}</div>
     </div>`;
@@ -2519,20 +2521,20 @@ function renderHotels() {
   const banner = document.getElementById('hotel-strategy-banner');
   if (adviceTag) {
     adviceTag.textContent = takaNights > 0
-      ? `🧳 高山連住 ${takaNights} 晚（2/23–2/26 鐵塔＋高山共 3 晚大行李鎖名站）`
+      ? `🧳 高山連住 ${takaNights} 晚（${takaNights + 1} 天 ${takaNights} 夜輕裝遠征）`
       : '🧳 全程平地樞紐移動・無高山換宿';
   }
   if (banner) {
-    banner.innerHTML = `<strong>🧳 實訂 4 段住宿行李無縫接力策略（2/20–2/28）：</strong>
-      ① <strong>2/20–2/23（N1–N3）</strong>入住 <strong>Nikko Style Nagoya</strong> 3 晚；
-      ② <strong>2/23 上午退房</strong>後將大行李鎖進 <strong>JR 名古屋站大型寄物櫃（2/23–2/26 剛好 3 天期限內｜約 ¥2,400）</strong>，只背過夜包先住 <strong>THE TOWER HOTEL NAGOYA（2/23–2/24）</strong>，隔天直接北上連住 <strong>Hotel and Spa Gift TAKAYAMA（2/24–2/26）</strong>；
-      ③ <strong>2/26 下午返抵名古屋站</strong>領回大行李箱，搭 JR/名鐵 1 站入住 <strong>名古屋金山酒店（2/26–2/28）</strong> 2 晚，最後一天直接從金山站搭名鐵赴中部機場！`;
+    banner.innerHTML = takaNights > 0
+      ? `<strong>🧳 實訂 4 段住宿行李接力策略（依甘特圖即時連動）：</strong>
+         2/23 上午從 Nikko Style Nagoya 退房後，將大行李箱鎖進 JR 名古屋站大型寄物櫃（2/23–2/26 共 3 晚剛好符合車站 3 天上限，約 ¥2,400），只背輕裝過夜包入住鐵塔飯店（1 晚）＋ 高山 Gift 溫泉飯店（${takaNights} 晚）；2/26 返站領回大行李入住名古屋金山酒店！`
+      : `<strong>🏨 當前住宿配置提示：</strong>目前甘特圖未安排高山過夜區間；若需遠征新穗高 2,156m，建議於 N5–N6 拖曳或新增高山溫泉住宿。`;
   }
 
   const hg = document.getElementById('hotels-grid');
   if (!hg) return;
   hg.innerHTML = STATE.hotelStays.map(h => {
-    const g = TRIP.GEO[h.geoKey] || TRIP.GEO.nikko_style;
+    const g = TRIP.GEO[h.geoKey] || TRIP.GEO.meitetsu_nagoya;
     const nights = h.end - h.start + 1;
     const subTotal = nights * (Number(h.rate) || 0);
     const dStart = TRIP.DAYS[h.start - 1];
@@ -2626,7 +2628,6 @@ function finishGanttDrag(e) {
 document.addEventListener('pointerup', finishGanttDrag);
 document.addEventListener('pointercancel', finishGanttDrag);
 
-/* -------------------- 美食、典故、預算、日文語音與 JMA 氣象渲染 -------------------- */
 function renderFoodStatic() {
   const ngo = document.getElementById('ngo-shopping-grid');
   if (ngo) {
@@ -2654,8 +2655,26 @@ function renderFoodCardsOnly() {
       return `<button type="button" class="pill ${foodArea===a?'active':''}" data-action="set-food-area" data-area="${esc(a)}">${esc(a)} (${cnt})</button>`;
     }).join('');
   }
+
+  const tagOptions = ['全部', '拉麵', '燒肉', '飛驒牛', '鰻魚飯', '味噌豬排', '壽司海鮮', '甜點喫茶', '伴手禮', '居酒屋・小吃', '名古屋名物'];
+  const tagPills = document.getElementById('food-tag-pills');
+  if (tagPills) {
+    const areaPool = TRIP.FOODS.filter(f => foodArea === '全部' || f.area === foodArea);
+    tagPills.innerHTML = tagOptions.map(tg => {
+      const cnt = tg === '全部' ? areaPool.length : areaPool.filter(f => (f.tags || []).includes(tg)).length;
+      return `<button type="button" class="pill vermilion ${foodTag===tg?'active':''}" data-action="set-food-tag" data-tag="${esc(tg)}">${tg === '全部' ? '全部類型' : '#' + esc(tg)} (${cnt})</button>`;
+    }).join('');
+  }
+
   const q = foodQuery.trim().toLowerCase();
-  const filtered = TRIP.FOODS.filter(f => (foodArea === '全部' || f.area === foodArea) && (!q || (f.name + f.cat + f.note + f.area).toLowerCase().includes(q)));
+  const filtered = TRIP.FOODS.filter(f => {
+    const matchArea = foodArea === '全部' || f.area === foodArea;
+    const matchTag = foodTag === '全部' || (f.tags || []).includes(foodTag);
+    const tagStr = (f.tags || []).join(' ');
+    const matchQ = !q || (f.name + ' ' + f.cat + ' ' + tagStr + ' ' + f.note + ' ' + f.area + ' D' + f.day).toLowerCase().includes(q);
+    return matchArea && matchTag && matchQ;
+  });
+
   const eaten = TRIP.FOODS.filter(f => STATE.checkins['food_' + f.id]).length;
   const ec = document.getElementById('food-eaten-count');
   if (ec) ec.textContent = `已吃過 ${eaten} / ${TRIP.FOODS.length} 間`;
@@ -2666,12 +2685,14 @@ function renderFoodCardsOnly() {
       const fid = 'food_' + f.id;
       const done = Boolean(STATE.checkins[fid]);
       const tabelogUrl = `https://tabelog.com/rstLst/?vs=1&sw=${encodeURIComponent(f.name)}`;
+      const tagChips = (f.tags || []).map(t => `<button type="button" class="tag" style="cursor:pointer;margin-right:4px" data-action="set-food-tag" data-tag="${esc(t)}">#${esc(t)}</button>`).join('');
       return `<div class="card">
         <div class="topbar-group" style="justify-content:space-between">
-          <span class="tag">${esc(f.area)} · ${esc(f.cat)}</span>
+          <span class="tag">📍 ${esc(f.area)} · D${f.day || 1}</span>
           <button type="button" class="btn btn-sm ${done ? 'btn-green' : 'btn-sec'}" data-action="toggle-food" data-fid="${fid}" data-day="${f.day||1}" data-name="${esc(f.name)}" data-lat="${f.lat}" data-lng="${f.lng}">${done ? '🍽️ 已吃過' : '🍽️ 標記吃過'}</button>
         </div>
-        <h4 style="margin:6px 0;font-family:var(--font-headline)">${esc(f.name)}</h4>
+        <h4 style="margin:6px 0 4px;font-family:var(--font-headline)">${esc(f.name)}</h4>
+        <div style="margin-bottom:6px">${tagChips}</div>
         <p style="margin:0 0 8px;font-size:0.86rem;color:var(--on-surface-variant)">${esc(f.note)}</p>
         <div class="topbar-group">
           <a class="btn btn-sm btn-green" href="${buildGoogleMapsPlaceUrl(f.name, f.lat, f.lng)}" target="_blank" rel="noopener noreferrer">🗺️ 地圖 ↗</a>
@@ -2679,7 +2700,7 @@ function renderFoodCardsOnly() {
           <button type="button" class="btn btn-sm btn-sec" data-action="copy-text" data-text="${esc(f.name)}">📋 複製店名</button>
         </div>
       </div>`;
-    }).join('') || '<div class="card">找不到符合關鍵字的美食，請試試其他字詞。</div>';
+    }).join('') || '<div class="card">找不到符合條件的美食，請點選「全部」或清除搜尋關鍵字。</div>';
   }
 }
 
@@ -3348,6 +3369,7 @@ document.addEventListener('click', (e) => safeRun(() => {
     LS.set('ng2027_trmark', STATE.trMarks);
     renderTransport();
   } else if (act === 'set-food-area') { foodArea = actEl.dataset.area; renderFoodCardsOnly(); }
+  else if (act === 'set-food-tag') { foodTag = actEl.dataset.tag; renderFoodCardsOnly(); }
   else if (act === 'toggle-food') {
     const fid = actEl.dataset.fid;
     const next = !STATE.checkins[fid];
