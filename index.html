@@ -65,7 +65,6 @@ html, body {
   margin: 0;
   padding: 0;
   background-color: var(--background);
-  /* 離線 SVG Data URI 青海波淡紋 */
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%23c89d54' stroke-opacity='0.13' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23c89d54' stroke-opacity='0.10' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='12' fill='none' stroke='%23c89d54' stroke-opacity='0.08' stroke-width='1'/%3E%3Ccircle cx='0' cy='16' r='28' fill='none' stroke='%23c89d54' stroke-opacity='0.10' stroke-width='1'/%3E%3Ccircle cx='64' cy='16' r='28' fill='none' stroke='%23c89d54' stroke-opacity='0.10' stroke-width='1'/%3E%3C/svg%3E");
   color: var(--on-surface);
   font-family: var(--font-body);
@@ -77,7 +76,6 @@ button, input, select, textarea { font-family: inherit; color: inherit; }
 button { cursor: pointer; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 
-/* 頂部精簡控制列 */
 .site-topbar {
   position: sticky;
   top: 0;
@@ -123,10 +121,8 @@ button { cursor: pointer; }
 }
 .top-btn.active { background: var(--accent-vermilion); border-color: var(--accent-vermilion); font-weight: 700; }
 
-/* 漆墨七宝暖簾 Hero 標題帶 */
 .title-band {
   background-color: var(--header-lacquer);
-  /* 離線 SVG Data URI 七宝紋暗紋 */
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='none' stroke='%23c89d54' stroke-opacity='0.14' stroke-width='1'/%3E%3Ccircle cx='0' cy='24' r='22' fill='none' stroke='%23c89d54' stroke-opacity='0.14' stroke-width='1'/%3E%3Ccircle cx='48' cy='24' r='22' fill='none' stroke='%23c89d54' stroke-opacity='0.14' stroke-width='1'/%3E%3Ccircle cx='24' cy='0' r='22' fill='none' stroke='%23c89d54' stroke-opacity='0.14' stroke-width='1'/%3E%3Ccircle cx='24' cy='48' r='22' fill='none' stroke='%23c89d54' stroke-opacity='0.14' stroke-width='1'/%3E%3C/svg%3E");
   color: var(--on-primary);
   padding: var(--space-lg) var(--space-md);
@@ -178,7 +174,6 @@ button { cursor: pointer; }
 .kpi-sub { font-size: 0.78rem; color: var(--tertiary); font-weight: 600; }
 .kpi-link-btn { background: none; border: none; padding: 0; text-align: left; color: var(--accent-vermilion); font-weight: 700; font-size: 0.78rem; text-decoration: underline; }
 
-/* Hero KPI 可折疊收納列 */
 .hero-kpi-details { margin-top: var(--space-sm); }
 .hero-kpi-summary {
   list-style: none;
@@ -201,7 +196,6 @@ button { cursor: pointer; }
 .hero-kpi-details[open] .hero-kpi-caret { transform: rotate(180deg); }
 .hero-kpi-caret { display: inline-block; transition: transform var(--dur-micro) var(--ease-out); color: var(--outline); }
 
-/* 11 大吸頂分頁導覽列 */
 .nav-bar {
   position: sticky;
   top: 0;
@@ -240,7 +234,6 @@ button { cursor: pointer; }
   background: var(--surface-container);
 }
 
-/* 主內容區域 */
 .page-grid {
   max-width: 1180px;
   margin: 0 auto;
@@ -265,7 +258,6 @@ button { cursor: pointer; }
 }
 .section-head h2 { font-family: var(--font-headline); font-size: var(--headline-size); margin: 0; color: var(--primary); }
 
-/* 卡片、按鈕與膠囊標籤 */
 .card {
   background: var(--surface-container-low);
   border: var(--hairline);
@@ -327,7 +319,6 @@ button { cursor: pointer; }
 .tag-green { background: var(--primary-container); color: var(--secondary); border-color: var(--secondary); }
 .tag-red { background: var(--surface-container-low); color: var(--accent-vermilion); border-color: var(--accent-vermilion); }
 
-/* 地圖畫框 */
 .map-frame {
   background: var(--surface-container-low);
   border: 2px solid var(--outline);
@@ -341,7 +332,6 @@ button { cursor: pointer; }
 .pulse-ring { animation: pulseRing 2s infinite; transform-origin: center; }
 @keyframes pulseRing { 0% { opacity: 0.85; r: 10; } 100% { opacity: 0; r: 22; } }
 
-/* 直式時間軸與照片牆 */
 .timeline { border-left: 3px solid var(--outline); padding-left: var(--space-md); margin-left: var(--space-xs); }
 .tl-item {
   position: relative;
@@ -374,7 +364,6 @@ button { cursor: pointer; }
 .photo-thumb-box img { width: 100%; height: 100%; object-fit: cover; cursor: pointer; }
 .photo-del-btn { position: absolute; top: 2px; right: 2px; background: var(--header-lacquer); color: var(--on-primary); border: none; width: 22px; height: 22px; border-radius: 50%; font-size: 12px; line-height: 1; }
 
-/* 表格與表單 */
 .table-wrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
 th, td { padding: 8px 10px; border-bottom: var(--hairline); text-align: left; }
@@ -392,7 +381,6 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; font-fam
   font-size: 0.9rem;
 }
 
-/* 手風琴與進度條 */
 details.wafu-acc {
   background: var(--surface-container-low);
   border: var(--hairline);
@@ -452,6 +440,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
 .gantt-bar.c-nagoya { background: var(--primary); border: 1px solid #163350; }
 .gantt-bar.c-tower { background: var(--accent-vermilion); border: 1px solid #8a2018; }
 .gantt-bar.c-takayama { background: var(--secondary); border: 1px solid #1b3b30; }
+.gantt-bar.c-kanayama { background: #4c7399; border: 1px solid #35526e; }
 .gantt-bar.c-custom { background: var(--tertiary); border: 1px solid #634619; }
 .gantt-gap-strip { display: grid; grid-template-columns: 150px repeat(8, 1fr); gap: 3px; margin-top: 6px; padding-top: 6px; border-top: var(--hairline); }
 .gantt-night-pill { text-align: center; font-size: 0.72rem; padding: 3px 2px; border-radius: var(--rounded); font-weight: 700; }
@@ -462,7 +451,6 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
 .prog-fill { height: 100%; background: var(--secondary); transition: width var(--dur-short) var(--ease-out); }
 .prog-fill.warn { background: var(--accent-vermilion); }
 
-/* 右下角浮動工具列 */
 .fab-dock {
   position: fixed;
   right: var(--space-md);
@@ -473,9 +461,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
   align-items: flex-end;
   gap: var(--space-xs);
 }
-.fab-dock.is-collapsed .fab-item {
-  display: none;
-}
+.fab-dock.is-collapsed .fab-item { display: none; }
 .fab-btn {
   background: var(--header-lacquer);
   color: var(--on-primary);
@@ -506,7 +492,6 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
 }
 .fab-btn.hidden { display: none; }
 
-/* 6 組互動視窗 */
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -545,7 +530,6 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
 .zoom-viewport { overflow: auto; max-height: 70vh; border: var(--hairline); background: var(--background); }
 .big-jp-text { font-size: clamp(1.6rem, 5vw, 2.5rem); font-weight: 700; line-height: 1.35; color: var(--primary); margin: var(--space-md) 0; }
 
-/* Toast 提示 */
 .toast-msg {
   position: fixed;
   left: 50%;
@@ -562,7 +546,6 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
 }
 .toast-msg.show { display: block; }
 
-/* 列印專用容器 */
 #print-all-container { display: none; }
 @media print {
   body { background: #ffffff; color: #000000; background-image: none; }
@@ -608,13 +591,13 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
       <div>
         <div class="hero-kicker">2027 NAGOYA &amp; HIDA TAKAYAMA SOLO HANDBOOK · NGO 單點進出</div>
         <h1>2027 名古屋・飛驒高山 9 天 8 夜冬季獨旅手冊</h1>
-        <p class="hero-lede">JR 東海飛驒 3 日套票遠征新穗高 2,156m 雪峰、高山溫泉慶生、金山＆名站雙樞紐美食巡禮，以及中部機場（NGO）回國採購全攻略。</p>
+        <p class="hero-lede">JR 東海飛驒 3 日套票遠征新穗高 2,156m 雪峰、Nikko Style Nagoya 3 晚 → 鐵塔飯店 1 晚 → 高山溫泉連住 2 晚慶生 → 名古屋金山酒店 2 晚，以及中部機場（NGO）回國採購全攻略。</p>
         <div class="hero-badges">
           <span class="countdown-badge" id="hero-countdown">計算倒數中…</span>
           <span class="tag" id="hero-checkin-pill">打卡 0 站 · 足跡 0 筆</span>
         </div>
       </div>
-      <div class="hanko-stamp">V8.8｜和風朱印｜飛驒獨旅</div>
+      <div class="hanko-stamp">V8.8｜和風朱印｜實訂同步版</div>
     </div>
     <details class="hero-kpi-details" id="hero-kpi-details">
       <summary class="hero-kpi-summary">
@@ -628,9 +611,9 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
           <div class="kpi-sub">新穗高西穗高口展望台＆雪之迴廊</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">溫泉遠征策略</div>
-          <div class="kpi-val">3 天 2 夜</div>
-          <div class="kpi-sub">輕裝連住高山・大行李寄名站</div>
+          <div class="kpi-label">實訂 4 段住宿樞紐</div>
+          <div class="kpi-val">8 晚已訂</div>
+          <div class="kpi-sub">Nikko 3晚・鐵塔 1晚・高山 2晚・金山 2晚</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-label">總預算（零誤差基準）</div>
@@ -672,7 +655,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
       <h2>📅 9 日實戰行程＆規劃路線圖</h2>
       <div class="topbar-group">
         <span class="tag" id="itin-stats-pill">已打卡 0 站｜已記帳 ¥0</span>
-        <a class="btn btn-sm btn-green" href="https://www.google.com/maps/dir/Chubu+Centrair+International+Airport/Nagoya+Station/Inuyama+Castle/Takayama+Station/Shinhotaka+Ropeway/Gifu+Castle/Osu+Kannon/Chubu+Centrair+International+Airport" target="_blank" rel="noopener noreferrer">🧭 全趟路線 ↗</a>
+        <a class="btn btn-sm btn-green" href="https://www.google.com/maps/dir/Chubu+Centrair+International+Airport/Nikko+Style+Nagoya/Inuyama+Castle/THE+TOWER+HOTEL+NAGOYA/Takayama+Station/Shinhotaka+Ropeway/Nagoya+Kanayama+Hotel/Gifu+Castle/Chubu+Centrair+International+Airport" target="_blank" rel="noopener noreferrer">🧭 全趟路線 ↗</a>
         <button type="button" class="btn btn-sm" data-action="open-map-zoom" data-mode="plan">🔍 放大檢視 (100%–240%)</button>
       </div>
     </div>
@@ -683,7 +666,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
     <div id="itinerary-content"></div>
   </section>
 
-  <!-- ==================== 分頁 2：實際足跡＆動態路線圖 (V8.7 新增核心模組) ==================== -->
+  <!-- ==================== 分頁 2：實際足跡＆動態路線圖 ==================== -->
   <section id="panel-footprint" class="tab-panel">
     <div class="section-head">
       <h2>📍 實際足跡記錄＆動態路線圖</h2>
@@ -694,25 +677,22 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
       </div>
     </div>
 
-    <!-- 4 張即時足跡統計 KPI -->
     <div class="kpi-grid" id="fp-kpi-grid" style="margin-bottom:var(--space-md)"></div>
 
-    <!-- 880x530 雙面板經緯度投影和風實際軌跡地圖 -->
     <div class="map-frame">
       <div class="map-svg-wrap" id="fp-map-wrap"></div>
     </div>
 
-    <!-- 三軌快速新增表單 -->
     <div class="card">
-      <h3 style="margin-top:0;font-family:var(--font-headline)">➕ 快速新增實際到訪點（內建 62 處補登 ＆ 手機單鍵 GPS 定位）</h3>
+      <h3 style="margin-top:0;font-family:var(--font-headline)">➕ 快速新增實際到訪點（內建 64 處補登 ＆ 手機單鍵 GPS 定位）</h3>
       <div class="form-grid">
         <div class="field">
-          <label for="fp-preset">內建 35 景點＋27 美食快速選單</label>
+          <label for="fp-preset">內建 37 景點飯店＋27 美食快速選單</label>
           <select id="fp-preset"><option value="">— 手動輸入或選取內建地點 —</option></select>
         </div>
         <div class="field">
           <label for="fp-name">實際到訪地點名稱 *</label>
-          <input type="text" id="fp-name" placeholder="例：飛驒高山 1969 復古喫茶">
+          <input type="text" id="fp-name" placeholder="例：Nikko Style Nagoya / 飛驒高山古街">
         </div>
         <div class="field">
           <label for="fp-day">所屬旅遊天數</label>
@@ -735,22 +715,22 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
         </div>
         <div class="field">
           <label for="fp-lat">緯度 (Lat)</label>
-          <input type="number" step="0.00001" id="fp-lat" placeholder="35.17092">
+          <input type="number" step="0.00001" id="fp-lat" placeholder="35.16842">
         </div>
         <div class="field">
           <label for="fp-lng">經度 (Lng)</label>
-          <input type="number" step="0.00001" id="fp-lng" placeholder="136.88154">
+          <input type="number" step="0.00001" id="fp-lng" placeholder="136.89015">
         </div>
         <div class="field">
           <label for="fp-area-center">離線區域中心輔助座標</label>
           <select id="fp-area-center">
             <option value="">— 無 GPS 訊號時快速套用區域中心 —</option>
-            <option value="35.17092,136.88154">名古屋站 (35.1709, 136.8815)</option>
-            <option value="35.14306,136.90066">金山站樞紐 (35.1431, 136.9007)</option>
-            <option value="35.16420,136.90520">榮・大須商圈 (35.1642, 136.9052)</option>
+            <option value="35.16842,136.89015">Nikko Style Nagoya / 名站 (35.1684, 136.8902)</option>
+            <option value="35.14306,136.90066">名古屋金山酒店 / 金山站 (35.1431, 136.9007)</option>
+            <option value="35.17228,136.90833">THE TOWER HOTEL / 榮 (35.1723, 136.9083)</option>
             <option value="35.38828,136.93924">犬山城 (35.3883, 136.9392)</option>
             <option value="35.43391,136.78219">岐阜金華山 (35.4339, 136.7822)</option>
-            <option value="36.14084,137.25128">飛驒高山 (36.1408, 137.2513)</option>
+            <option value="36.14084,137.25128">Hotel Gift TAKAYAMA / 高山 (36.1408, 137.2513)</option>
             <option value="36.26230,137.57380">新穗高纜車 (36.2623, 137.5738)</option>
             <option value="34.85842,136.81242">常滑・中部機場 (34.8584, 136.8124)</option>
           </select>
@@ -758,7 +738,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
       </div>
       <div class="field" style="margin-top:var(--space-sm)">
         <label for="fp-note">現場短評或停留心得（選填）</label>
-        <input type="text" id="fp-note" placeholder="例：雪景絕美、白醬雞胸超嫩、免排隊進場">
+        <input type="text" id="fp-note" placeholder="例：Nikko Style 設計超美、雪景絕美、免排隊進場">
       </div>
       <div class="topbar-group" style="margin-top:var(--space-sm)">
         <button type="button" class="btn btn-sec btn-sm" data-action="fp-set-now">⏱️ 設為現在 (JST)</button>
@@ -767,10 +747,8 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
       </div>
     </div>
 
-    <!-- 天數篩選列 -->
     <div class="pill-row" id="fp-filter-bar"></div>
 
-    <!-- Google Maps 分段真實路線外連 + CSV & GPX 1.1 匯出 -->
     <div class="topbar-group" style="margin-bottom:var(--space-md)">
       <div id="fp-gmaps-routes" class="topbar-group"></div>
       <button type="button" class="btn btn-sec btn-sm" data-action="fp-export-csv">📥 匯出足跡 CSV</button>
@@ -778,7 +756,6 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
       <button type="button" class="btn btn-red btn-sm" data-action="fp-clear-all" id="fp-clear-btn">🗑️ 清空足跡</button>
     </div>
 
-    <!-- 依時間序直式足跡時間軸 -->
     <div id="fp-timeline-list"></div>
   </section>
 
@@ -806,31 +783,29 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
   <!-- ==================== 分頁 4：住宿樞紐策略 ==================== -->
   <section id="panel-hotel" class="tab-panel">
     <div class="section-head">
-      <h2>🏨 住宿甘特圖時間軸＆樞紐連動策略</h2>
-      <span class="tag" id="hotel-total-badge">8 晚合計 ¥171,400</span>
+      <h2>🏨 住宿甘特圖時間軸＆實訂 4 大樞紐配置（8 晚全已預訂）</h2>
+      <span class="tag" id="hotel-total-badge">已排 8/8 晚｜合計 ¥171,400</span>
     </div>
 
-    <!-- 防重疊甘特圖住宿時間軸 -->
     <div class="card">
       <div class="gantt-toolbar">
         <div>
-          <h3 style="margin:0;font-family:var(--font-headline)">📊 8 晚住宿防重疊甘特圖（支援滑鼠＆觸控拖曳邊界／平移）</h3>
-          <div style="font-size:0.82rem;color:var(--on-surface-variant)">拖曳色條左右把手調整入住／退房晚數，或按住色條中央左右平移，即時同步 Day 1–9 每日行程！</div>
+          <h3 style="margin:0;font-family:var(--font-headline)">📊 8 晚實訂住宿防重疊甘特圖（支援滑鼠＆觸控拖曳邊界／平移）</h3>
+          <div style="font-size:0.82rem;color:var(--on-surface-variant)">已同步您預訂的 4 間旅館區間（Nikko Style 3晚 → 鐵塔 1晚 → 高山 Gift 2晚 → 金山酒店 2晚），拖曳可即時模擬調整並連動每日行程！</div>
         </div>
         <div class="topbar-group">
           <button type="button" class="pill active" id="gantt-mode-strict" data-action="gantt-set-mode" data-mode="strict">🔒 嚴格邊界鎖定</button>
           <button type="button" class="pill vermilion" id="gantt-mode-push" data-action="gantt-set-mode" data-mode="push">🌊 自動順延推擠</button>
-          <button type="button" class="btn btn-sm btn-sec" data-action="gantt-reset">🔄 重設預設 8 晚</button>
+          <button type="button" class="btn btn-sm btn-sec" data-action="gantt-reset">🔄 還原實訂 8 晚配置</button>
         </div>
       </div>
 
       <div class="gantt-wrap" id="hotel-gantt-wrap"></div>
 
-      <!-- 快速新增住宿區間列 -->
       <div class="form-grid" style="margin-top:var(--space-sm);padding-top:var(--space-sm);border-top:var(--hairline)">
         <div class="field">
           <label for="gt-new-name">新增飯店／住宿名稱</label>
-          <input type="text" id="gt-new-name" placeholder="例：金山站快適商旅 / 下呂溫泉宿">
+          <input type="text" id="gt-new-name" placeholder="例：下呂溫泉宿 / 名站備案商旅">
         </div>
         <div class="field">
           <label for="gt-new-start">入住晚次 (Night 1=D1晚)</label>
@@ -853,10 +828,10 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
         <div class="field">
           <label for="gt-new-geo">對應區域座標</label>
           <select id="gt-new-geo">
-            <option value="meitetsu_nagoya">名古屋站樞紐</option>
-            <option value="kanayama">金山站 8 線樞紐</option>
-            <option value="sakae_tower">榮・名古屋電視塔</option>
-            <option value="takayama_st">飛驒高山站</option>
+            <option value="nikko_style">Nikko Style Nagoya (名站/國際中心)</option>
+            <option value="sakae_tower">THE TOWER HOTEL NAGOYA (榮)</option>
+            <option value="takayama_st">Hotel and Spa Gift TAKAYAMA</option>
+            <option value="kanayama">名古屋金山酒店 (金山 8 線樞紐)</option>
             <option value="gero_onsen">下呂溫泉</option>
           </select>
         </div>
@@ -879,7 +854,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
     </div>
     <div class="card">
       <h3 style="margin-top:0;font-family:var(--font-headline)">✈️ 回國當天｜中部國際機場（NGO）美食與經典伴手禮指南</h3>
-      <p style="font-size:0.88rem;color:var(--on-surface-variant)">最後一天退房後搭名鐵 μ-SKY（28 分鐘｜¥980+特別車票¥450）直達機場，依序享受「T1 4F 藍天城名古屋老店料理＆蝦仙貝之里 → 託運前辦理 2026/11 新制退稅海關確認 → T2 Flight of Dreams 看波音 787 原型機」。</p>
+      <p style="font-size:0.88rem;color:var(--on-surface-variant)">最後一天從 <strong>名古屋金山酒店</strong> 退房後，直接於金山站搭名鐵常滑線／μ-SKY（最快 24 分鐘直達機場！），依序享受「T1 4F 藍天城名古屋老店料理＆蝦仙貝之里 → 託運前辦理 2026/11 新制退稅海關確認 → T2 Flight of Dreams 看波音 787 原型機」。</p>
       <div class="card-grid" id="ngo-shopping-grid"></div>
     </div>
     <div class="card">
@@ -1065,7 +1040,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
     </div>
     <div class="card">
       <div class="topbar-group" style="justify-content:space-between;margin-bottom:var(--space-sm)">
-        <h3 style="margin:0;font-family:var(--font-headline)">📋 8 組訂位代號與憑證收納盒</h3>
+        <h3 style="margin:0;font-family:var(--font-headline)">📋 8 組訂位代號與憑證收納盒（4 間實訂飯店已登錄）</h3>
         <div class="topbar-group">
           <button type="button" class="btn btn-sm" data-action="bk-add">+ 新增訂位卡</button>
           <button type="button" class="btn btn-sm btn-sec" data-action="export-backup">💾 匯出整站 JSON 備份</button>
@@ -1162,7 +1137,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
     <div class="modal-body">
       <div class="field">
         <label for="global-search-input">輸入關鍵字（行程、實際足跡、27 美食、機場伴手禮、故事、日文、退稅）</label>
-        <input type="search" id="global-search-input" placeholder="試試：新穗高、味藏天国、蝦仙貝、退稅、三輪神社…">
+        <input type="search" id="global-search-input" placeholder="試試：Nikko、金山酒店、新穗高、味藏天国、蝦仙貝…">
       </div>
       <div class="pill-row" style="margin-top:var(--space-sm)" id="search-hot-tags"></div>
       <div id="search-results-box"></div>
@@ -1200,118 +1175,119 @@ window.TRIP_DATA = {
     tokoname: { n:'常滑陶瓷散步道 (招財貓)', lat:34.88950, lng:136.84210, area:'常滑', day:9 },
     fod: { n:'FLIGHT OF DREAMS (B787)', lat:34.85680, lng:136.81650, area:'常滑', day:9 },
     meitetsu_nagoya: { n:'名鐵／JR 名古屋站', lat:35.17092, lng:136.88154, area:'名古屋', day:1 },
-    kanayama: { n:'金山綜合站樞紐', lat:35.14306, lng:136.90066, area:'名古屋', day:7 },
-    takashimaya: { n:'JR 名古屋高島屋 (艾許奶油甜點)', lat:35.17145, lng:136.88255, area:'名古屋', day:6 },
+    nikko_style: { n:'Nikko Style Nagoya (名古屋日航尚格酒店)', lat:35.16842, lng:136.89015, area:'名古屋', day:1 },
+    kanayama: { n:'名古屋金山酒店／金山綜合站樞紐', lat:35.14306, lng:136.90066, area:'名古屋', day:7 },
+    takashimaya: { n:'JR 名古屋高島屋 (艾許奶油甜點)', lat:35.17145, lng:136.88255, area:'名古屋', day:7 },
     noritake: { n:'則武之森', lat:35.17830, lng:136.88190, area:'名古屋', day:3 },
     toyota_tech: { n:'豐田產業技術紀念館', lat:35.18230, lng:136.87630, area:'名古屋', day:3 },
     nagoya_castle: { n:'名古屋城・本丸御殿', lat:35.18556, lng:136.89906, area:'名古屋', day:3 },
     tokugawa: { n:'德川園・德川美術館', lat:35.18378, lng:136.93332, area:'名古屋', day:3 },
-    sakae_tower: { n:'中部電力 MIRAI TOWER', lat:35.17228, lng:136.90833, area:'名古屋', day:3 },
-    oasis21: { n:'綠洲 21 (Oasis 21)', lat:35.17120, lng:136.90960, area:'名古屋', day:3 },
-    atsuta: { n:'熱田神宮', lat:35.12778, lng:136.90856, area:'名古屋', day:7 },
-    shirotori: { n:'白鳥庭園', lat:35.12430, lng:136.89890, area:'名古屋', day:7 },
+    sakae_tower: { n:'THE TOWER HOTEL NAGOYA / MIRAI TOWER', lat:35.17228, lng:136.90833, area:'名古屋', day:4 },
+    oasis21: { n:'綠洲 21 (Oasis 21)', lat:35.17120, lng:136.90960, area:'名古屋', day:4 },
+    atsuta: { n:'熱田神宮', lat:35.12778, lng:136.90856, area:'名古屋', day:8 },
+    shirotori: { n:'白鳥庭園', lat:35.12430, lng:136.89890, area:'名古屋', day:8 },
     osu_kannon: { n:'大須觀音＆萬松寺通', lat:35.15972, lng:136.89972, area:'名古屋', day:8 },
     miwa_shrine: { n:'三輪神社 (17:00 關門)', lat:35.16180, lng:136.90490, area:'名古屋', day:8 },
     inuyama_castle: { n:'國寶犬山城', lat:35.38828, lng:136.93924, area:'犬山', day:2 },
     sanko_inari: { n:'三光稻荷神社 (洗錢)', lat:35.38630, lng:136.93990, area:'犬山', day:2 },
     urakuen: { n:'有樂苑・如庵茶室', lat:35.38690, lng:136.94420, area:'犬山', day:2 },
     inuyama_town: { n:'犬山城下町 (本町通)', lat:35.38210, lng:136.94030, area:'犬山', day:2 },
-    takayama_st: { n:'JR 高山站／濃飛巴士總站', lat:36.14084, lng:137.25128, area:'高山', day:4 },
-    miyagawa: { n:'宮川朝市', lat:36.14490, lng:137.25790, area:'高山', day:6 },
-    sanmachi: { n:'飛驒高山上三之町老街', lat:36.14190, lng:137.25970, area:'高山', day:4 },
-    takayama_jinya: { n:'高山陣屋', lat:36.13970, lng:137.25780, area:'高山', day:4 },
-    shinhotaka_base: { n:'新穗高溫泉纜車站', lat:36.26230, lng:137.57380, area:'新穗高', day:5 },
-    nishihotakaguchi: { n:'西穗高口展望台 (2,156m)', lat:36.28450, lng:137.58920, area:'新穗高', day:5 },
-    hirayu_mori: { n:'平湯之森露天溫泉', lat:36.18890, lng:137.54990, area:'新穗高', day:5 },
-    hida_cave: { n:'飛驒大鍾乳洞 (Plan B)', lat:36.15360, lng:137.39820, area:'高山', day:5 },
-    gero_onsen: { n:'下呂溫泉・合掌村 (Plan B)', lat:35.80540, lng:137.24350, area:'下呂', day:5 },
-    hida_furukawa: { n:'飛驒古川（白壁土藏街）', lat:36.23670, lng:137.18950, area:'飛驒古川', day:6 },
+    takayama_st: { n:'Hotel and Spa Gift TAKAYAMA / JR 高山站', lat:36.14084, lng:137.25128, area:'高山', day:5 },
+    miyagawa: { n:'宮川朝市', lat:36.14490, lng:137.25790, area:'高山', day:7 },
+    sanmachi: { n:'飛驒高山上三之町老街', lat:36.14190, lng:137.25970, area:'高山', day:5 },
+    takayama_jinya: { n:'高山陣屋', lat:36.13970, lng:137.25780, area:'高山', day:5 },
+    shinhotaka_base: { n:'新穗高溫泉纜車站', lat:36.26230, lng:137.57380, area:'新穗高', day:6 },
+    nishihotakaguchi: { n:'西穗高口展望台 (2,156m)', lat:36.28450, lng:137.58920, area:'新穗高', day:6 },
+    hirayu_mori: { n:'平湯之森露天溫泉', lat:36.18890, lng:137.54990, area:'新穗高', day:6 },
+    hida_cave: { n:'飛驒大鍾乳洞 (Plan B)', lat:36.15360, lng:137.39820, area:'高山', day:6 },
+    gero_onsen: { n:'下呂溫泉・合掌村 (Plan B)', lat:35.80540, lng:137.24350, area:'下呂', day:6 },
+    hida_furukawa: { n:'飛驒古川（白壁土藏街）', lat:36.23670, lng:137.18950, area:'飛驒古川', day:7 },
     gifu_st: { n:'JR 岐阜站・金神社', lat:35.40960, lng:136.75650, area:'岐阜', day:8 },
     kinkazan: { n:'金華山纜車＆岐阜城', lat:35.43391, lng:136.78219, area:'岐阜', day:8 },
     kawaramachi: { n:'長良川川原町古街', lat:35.43570, lng:136.77460, area:'岐阜', day:8 },
-    nagoya_port: { n:'名古屋港水族館・港灣區', lat:35.09120, lng:136.87810, area:'名古屋', day:7 },
-    ghibli_park: { n:'愛・地球博紀念公園 (吉卜力)', lat:35.17630, lng:137.08820, area:'長久手', day:7 }
+    nagoya_port: { n:'名古屋港水族館・港灣區', lat:35.09120, lng:136.87810, area:'名古屋', day:8 },
+    ghibli_park: { n:'愛・地球博紀念公園 (吉卜力)', lat:35.17630, lng:137.08820, area:'長久手', day:8 }
   },
 
   DAYS: [
     {
-      day:1, date:'2027-02-20', wd:'六', title:'抵達 NGO → 名古屋站大本營・飛驒套票開票劃位',
-      stations:['中部國際機場站','名鐵名古屋站','JR 名古屋站'],
+      day:1, date:'2027-02-20', wd:'六', title:'抵達 NGO → 入住 Nikko Style Nagoya（3晚）・飛驒套票開票劃位',
+      stations:['中部國際機場站','名鐵名古屋站','國際中心站'],
       events:[
         { spotId:'d1_ngo', time:'13:30', title:'抵達中部國際機場 (NGO) ＆ 領取實體 manaca', geoKey:'ngo', desc:'入關後依電車指標直行交通廣場，購票搭名鐵 μ-SKY 最快 28 分進名古屋（¥980+特別車票¥450），並購買實體 manaca 交通卡。', highlights:['完成 Visit Japan Web 電子通關 QR 掃描','領取／購買實體 manaca（台灣版三星無 FeliCa 晶片，務必用實體卡）'] },
-        { spotId:'d1_hotel', time:'15:30', title:'名站大本營 Check-in ＆ JR 全線人工櫃檯購票劃位', geoKey:'meitetsu_nagoya', desc:'入住名站西口飯店，隨即前往 JR 名古屋站中央大廳全線人工窗口購買「飛驒地區自由乘車券 ¥12,370」並劃位 D4/D6 特急飛驒號左側 A 席。', highlights:['D4 去程飛驒號優先劃「行進方向左側 A 席」看飛驒川溪谷','提醒：JR 網路取票與飛驒套票請直接走「全線人工售票處」以免機台權限不足'] },
-        { spotId:'d1_yabaton', time:'18:30', title:'晚餐：矢場とん 名古屋站エスカ店（味噌豬排）', geoKey:'meitetsu_nagoya', desc:'地下街直達，首夜先嚐濃郁八丁味噌鐵板豬排，搭配名古屋生啤。', highlights:['現場加淋特製赤味噌醬汁風味最道地','飯後順逛 24H MaxValu 太閤店或千里馬藥局補水與暖暖包'] }
+        { spotId:'d1_hotel', time:'15:30', title:'入住 Nikko Style Nagoya（連住 3 晚）＆ JR 全線人工櫃檯劃位', geoKey:'nikko_style', desc:'前往名站與國際中心站之間的精品設計飯店 Nikko Style Nagoya 辦理 Check-in，並至 JR 名古屋站全線人工窗口購買「飛驒地區自由乘車券 ¥12,370」劃妥 2/24 去程左側 A 席。', highlights:['Nikko Style Nagoya 兼具手沖咖啡文化與寬敞設計客房','去程飛驒號優先劃「行進方向左側 A 席」看飛驒川溪谷'] },
+        { spotId:'d1_yabaton', time:'18:30', title:'晚餐：矢場とん 名古屋站エスカ店（味噌豬排）', geoKey:'meitetsu_nagoya', desc:'地下街直達，首夜先嚐濃郁八丁味噌鐵板豬排，搭配名古屋生啤。', highlights:['現場加淋特製赤味噌醬汁風味最道地','飯後順逛柳橋中央市場周邊或便利商店補水與暖暖包'] }
       ]
     },
     {
-      day:2, date:'2027-02-21', wd:'日', title:'國寶犬山城・三光稻荷洗錢・有樂苑如庵茶室',
+      day:2, date:'2027-02-21', wd:'日', title:'國寶犬山城・三光稻荷洗錢・有樂苑如庵茶室（宿 Nikko Style）',
       stations:['名鐵名古屋站','犬山遊園站','犬山站'],
       events:[
-        { spotId:'d2_kako', time:'07:45', title:'早餐：喫茶店 KAKO 花車本店（名古屋喫茶文化）', geoKey:'meitetsu_nagoya', desc:'趁早避開排隊，點香緹厚片吐司搭紅豆泥與手工四果醬。', highlights:['體驗名古屋「點咖啡送吐司」モーニング文化','紅豆鮮奶油配微酸果醬層次極佳'] },
+        { spotId:'d2_kako', time:'07:45', title:'早餐：喫茶店 KAKO 花車本店（距 Nikko Style 步行 3 分！）', geoKey:'nikko_style', desc:'就位在 Nikko Style Nagoya 旁江川線運河邊！趁早步行 3 分鐘避開排隊，點香緹厚片吐司搭紅豆泥與手工四果醬。', highlights:['住 Nikko Style Nagoya 的最大地利：步行 3 分鐘直達排隊名店 KAKO 花車本店','紅豆鮮奶油配微酸果醬層次極佳'] },
         { spotId:'d2_inuyama', time:'09:30', title:'名鐵犬山城下町套票 → 三光稻荷神社＆犬山城', geoKey:'inuyama_castle', desc:'名鐵站購買套票（含來回車票＋犬山城＋有樂苑折價）。先在三光稻荷洗錢祈福、試舉許願石，再登日本現存最古木造天守。', highlights:['日本五大國寶天守之一，木梯陡峭需穿好脫穿保暖襪','三光稻荷粉色愛心繪馬與「錢洗池」必訪'] },
         { spotId:'d2_urakuen', time:'13:30', title:'犬山城下町吃五平餅・牛太郎壽司 → 有樂苑如庵茶室', geoKey:'urakuen', desc:'本町通品嚐五平餅與飛驒牛壽司，下午入有樂苑國寶茶室「如庵」品抹茶季節和菓子。', highlights:['如庵與京都待庵、密庵並稱「日本三大名席茶室」','1732 年報火警樓與江戶町屋街景適合慢拍'] },
         { spotId:'d2_horaien', time:'18:30', title:'晚餐：あつた蓬莱軒 神宮店／松坂屋店（鰻魚飯三吃）', geoKey:'atsuta', desc:'名古屋經典ひつまぶし：原味、配蔥花山葵海苔、淋熱高湯茶泡飯。', highlights:['建議提前到場候位，碳烤焦香鰻魚皮酥肉嫩'] }
       ]
     },
     {
-      day:3, date:'2027-02-22', wd:'一', title:'名古屋城本丸御殿・德川園・平日奢華入住鐵塔飯店',
-      stations:['名鐵名古屋站','名古屋城站','久屋大通站'],
+      day:3, date:'2027-02-22', wd:'一', title:'名古屋城本丸御殿・德川園（連住 Nikko Style 第 3 晚）',
+      stations:['國際中心站','名古屋城站','大曾根站'],
       events:[
         { spotId:'d3_castle', time:'09:15', title:'名古屋城＆本丸御殿（週一休館注意：避開則武與豐田館）', geoKey:'nagoya_castle', desc:'注意：豐田產業技術紀念館與則武之森週一公休！本日專攻開放中的名古屋城本丸御殿（豪華上洛殿、表書院金箔障壁畫）。', highlights:['二戰後歷時 10 年以月山松木精準復原的極致武家書院','屋頂金鯱為名古屋精神象徵'] },
-        { spotId:'d3_tower', time:'15:00', title:'Check-in：THE TOWER HOTEL NAGOYA（週一平日價省逾 NT$4,000）', geoKey:'sakae_tower', desc:'將大件行李寄放名站飯店或櫃檯，只帶過夜包入住登錄文化財鐵塔 4 樓以上的精品設計客房。', highlights:['入口位於久屋大通公園鐵塔南側','傍晚直上展望台與綠洲 21「水之宇宙船」拍藍調夜景'] },
-        { spotId:'d3_yamachan', time:'19:30', title:'晚餐：世界の山ちゃん 榮店（幻之胡椒手羽先）', geoKey:'sakae_tower', desc:'鹹香黑胡椒脆皮雞翅搭生啤酒或清酒，體驗豪邁名古屋夜生活。', highlights:['記得請店員示範「兩口去骨吃法」'] }
+        { spotId:'d3_tokugawa', time:'14:00', title:'德川園池泉庭園散策（連住 Nikko Style 第 3 晚免收行李）', geoKey:'tokugawa', desc:'漫步尾張德川家大名庭園欣賞冬末梅花與雪吊松景，傍晚輕鬆返回 Nikko Style Nagoya 休息整理過夜包。', highlights:['今晚準備好 2/23–2/26（鐵塔 1 晚＋高山 2 晚）的輕裝過夜包'] },
+        { spotId:'d3_yamachan', time:'19:30', title:'晚餐：世界の山ちゃん 納屋橋／名站店（幻之胡椒手羽先）', geoKey:'nikko_style', desc:'鹹香黑胡椒脆皮雞翅搭生啤酒或清酒，步行即可回飯店休息。', highlights:['記得請店員示範「兩口去骨吃法」'] }
       ]
     },
     {
-      day:4, date:'2027-02-23', wd:'二', title:'特急飛驒號北上 → 高山陣屋・上三之町老街・溫泉宿',
-      stations:['JR 名古屋站','JR 高山站'],
+      day:4, date:'2027-02-23', wd:'二', title:'Nikko Style 退房寄大行李 → 榮商圈＆入住 THE TOWER HOTEL NAGOYA',
+      stations:['名鐵名古屋站','榮站','久屋大通站'],
       events:[
-        { spotId:'d4_hida', time:'08:43', title:'啟用飛驒 3 日套票：JR 特急「ひだ」往高山（2h20m）', geoKey:'takayama_st', desc:'從名古屋站 11 號月台出發，欣賞木曾川與飛驒川溪谷雪景。抵達後於濃飛巴士總站兌換「高山＆新穗高 2 日自由乘車券」。', highlights:['兌換巴士 2 日券順便拿取雙面紙本時刻表（有站號對應廣播）','Check-in Hotel and Spa Gift TAKAYAMA 連住 2 晚'] },
-        { spotId:'d4_jinya', time:'13:30', title:'高山陣屋 → 上三之町老街（酒造試飲＆飛驒牛壽司）', geoKey:'sanmachi', desc:'走訪江戶幕府直轄代官所高山陣屋，漫步掛著杉玉的古老酒造街與中橋雪景。', highlights:['「こって牛」炙燒飛驒牛握壽司搭配仙貝盤超涮嘴','老街 16:30 後陸續打烊，務必把握午後時段'] },
-        { spotId:'d4_menya', time:'18:30', title:'晚餐：麺屋しらかわ（高山中華拉麵）＆ 溫泉大浴場', geoKey:'takayama_st', desc:'低溫雪夜喝一碗醬油柴魚細捲麵熱湯，回飯店泡頂樓溫泉舒緩身心。', highlights:['飯店大浴場配備乾濕分離與暖氣，夜間泡湯超放鬆'] }
+        { spotId:'d4_luggage', time:'10:00', title:'Nikko Style Nagoya 退房 → 大行李鎖進 JR 名古屋站大型寄物櫃', geoKey:'meitetsu_nagoya', desc:'上午退房後將大件行李鎖進 JR 名古屋站大型寄物櫃（2/23–2/26 共 3 晚，剛好符合車站 3 天寄物期限），只背輕裝過夜包前往榮商圈。', highlights:['JR 名古屋站大型寄物櫃最長可連續寄放 3 天（2/23 上午存 → 2/26 下午取）','輕裝搭東山線／櫻通線 5 分鐘即抵榮・久屋大通'] },
+        { spotId:'d4_tower', time:'15:00', title:'Check-in：THE TOWER HOTEL NAGOYA（2/23–2/24 入住）', geoKey:'sakae_tower', desc:'入住登錄有形文化財中部電力 MIRAI TOWER 4 樓以上的精品設計客房，傍晚直上展望台與綠洲 21「水之宇宙飛船」拍藍調夜景。', highlights:['入口位於久屋大通公園鐵塔南側','全館僅 15 間融合東海工藝與藝術品的限量客房'] },
+        { spotId:'d4_harbs', time:'17:30', title:'下午茶＆晚餐：HARBS 榮本店 ＆ 榮地下街美食', geoKey:'oasis21', desc:'步行 3 分鐘到發源地 HARBS 榮本店享用水果千層蛋糕，夜晚在久屋大通公園散步賞鐵塔點燈。', highlights:['發源地本店蛋糕分量十足、鮮奶油清爽不膩'] }
       ]
     },
     {
-      day:5, date:'2027-02-24', wd:'三', title:'🎂 生日特別企劃｜新穗高 2,156m 雪之迴廊・平湯之森・味藏天国',
+      day:5, date:'2027-02-24', wd:'三', title:'🎂 生日特別企劃｜特急飛驒號北上高山・陣屋古街・溫泉宿＆味藏天国慶生',
+      stations:['JR 名古屋站','JR 高山站','高山濃飛巴士總站'],
+      events:[
+        { spotId:'d5_hida', time:'08:43', title:'啟用飛驒 3 日套票：JR 特急「ひだ」北上高山（2h20m）', geoKey:'takayama_st', desc:'鐵塔飯店退房後赴名古屋站 11 號月台搭飛驒號，沿飛驒川溪谷北上。抵達後先於濃飛巴士總站兌換「高山＆新穗高 2 日自由乘車券」，並入住 Hotel and Spa Gift TAKAYAMA（2/24–2/26 連住 2 晚）。', highlights:['兌換巴士 2 日券順便拿取雙面紙本時刻表','生日當天入住距車站步行 5 分的頂樓天然溫泉飯店'] },
+        { spotId:'d5_jinya', time:'12:30', title:'高山陣屋 → 上三之町老街（飛驒牛握壽司＆清酒試飲）', geoKey:'sanmachi', desc:'走訪江戶幕府直轄代官所高山陣屋，漫步掛著杉玉的古老酒造街與中橋雪景。', highlights:['「こって牛」炙燒飛驒牛握壽司搭配仙貝盤超涮嘴','老街 16:30 後陸續打烊，把握午後黃金時段'] },
+        { spotId:'d5_ajikura', time:'18:30', title:'🎂 生日晚餐：JA 直營 味蔵天国（A5 飛驒牛炭火燒肉）', geoKey:'takayama_st', desc:'回高山直衝 JA 全農直營名店，點厚切飛驒牛沙朗與牛肋條慶祝生日！飯後回 Gift 飯店泡頂樓露天溫泉賞雪。', highlights:['建議 17:00 開門前或先抽整理券避免久候','搭配高山地酒冰室或梅酒完美慶生'] }
+      ]
+    },
+    {
+      day:6, date:'2027-02-25', wd:'四', title:'新穗高 2,156m 雙層纜車雪之迴廊・平湯之森雪見風呂（連住高山第 2 晚）',
       stations:['高山濃飛巴士總站','平湯溫泉','新穗高溫泉'],
       events:[
-        { spotId:'d5_ropeway', time:'07:40', title:'濃飛巴士 → 新穗高第 1・第 2 雙層纜車登 2,156m 西穗高口', geoKey:'nishihotakaguchi', desc:'憑套票免費搭巴士（約 1h45m），現場購纜車來回票（¥3,800）搭日本唯一雙層纜車登頂看北阿爾卑斯連峰與雪之迴廊。', highlights:['山腰與山頂常差 10°C 以上，務必戴毛帽、防風手套與墨鏡防雪盲','山頂必吃「頂上熱可可」並寄出紀念明信片'] },
-        { spotId:'d5_hirayu', time:'13:30', title:'中停「平湯之森」雪見露天風呂（16 座湯池）', geoKey:'hirayu_mori', desc:'下山中停平湯溫泉站步行 3 分鐘入湯（約 ¥700），在飄雪中泡乳白色硫磺泉慶生。', highlights:['注意每週一或特定檢修日可能休館，出發前看運行面板確認','毛巾可現場購買印有平湯字樣的紀念小毛巾'] },
-        { spotId:'d5_ajikura', time:'18:30', title:'🎂 生日晚餐：JA 直營 味蔵天国（A5 飛驒牛炭火燒肉）', geoKey:'takayama_st', desc:'回高山直衝 JA 全農直營名店，點厚切飛驒牛沙朗與牛肋條慶祝生日！', highlights:['建議 17:00 開門前或先抽整理券避免久候','搭配高山地酒冰室或梅酒完美收尾'] }
+        { spotId:'d6_ropeway', time:'07:40', title:'濃飛巴士 → 新穗高第 1・第 2 雙層纜車登 2,156m 西穗高口', geoKey:'nishihotakaguchi', desc:'憑套票兌換的 2 日券免費搭巴士（約 1h45m），現場購纜車來回票（¥3,800）搭日本唯一雙層纜車登頂看北阿爾卑斯連峰與雪之迴廊。', highlights:['山腰與山頂常差 10°C 以上，務必戴毛帽、防風手套與墨鏡防雪盲','山頂必吃「頂上熱可可」並寄出紀念明信片'] },
+        { spotId:'d6_hirayu', time:'13:30', title:'中停「平湯之森」雪見露天風呂（16 座湯池）', geoKey:'hirayu_mori', desc:'下山中停平湯溫泉站步行 3 分鐘入湯（約 ¥700），在飄雪中泡乳白色硫磺泉。', highlights:['男女合計 16 座森林露天浴池，飄雪氣氛絕佳','毛巾可現場購買印有平湯字樣的紀念小毛巾'] },
+        { spotId:'d6_menya', time:'18:30', title:'晚餐：麺屋しらかわ（高山中華拉麵）＆ Gift 飯店溫泉夜', geoKey:'takayama_st', desc:'低溫雪夜喝一碗醬油柴魚細捲麵熱湯，回 Hotel and Spa Gift TAKAYAMA 連住第 2 晚泡湯洗衣。', highlights:['飯店大浴場配備乾濕分離與暖氣，夜間泡湯超放鬆'] }
       ]
     },
     {
-      day:6, date:'2027-02-25', wd:'四', title:'宮川朝市 → 飛驒古川《你的名字》聖地 → 返名站獅子丸＆艾許奶油甜點',
-      stations:['JR 高山站','JR 飛驒古川站','JR 名古屋站'],
+      day:7, date:'2027-02-26', wd:'五', title:'宮川朝市 → 飛驒古川 → 返名站領大行李＆艾許甜點 → 入住名古屋金山酒店',
+      stations:['JR 高山站','JR 飛驒古川站','JR 名古屋站','金山站'],
       events:[
-        { spotId:'d6_miyagawa', time:'08:00', title:'宮川朝市（350m 河岸早市）', geoKey:'miyagawa', desc:'品嚐熱騰騰飛驒牛肉包、現烤手燒仙貝、無添加手工花生糖與味噌醃漬物。', highlights:['宮川朝市為日本三大朝市之一，早上 8–10 點攤位最齊全'] },
-        { spotId:'d6_furukawa', time:'10:00', title:'JR 飛驒古川白壁土藏街・跨線橋巡禮', geoKey:'hida_furukawa', desc:'憑飛驒 3 日套票免費搭 JR 15 分鐘北上，在靜謐雪巷感受飛驒匠人文化與圓光寺雪景。', highlights:['車站天橋可拍電影同款 JR 特急月台視角'] },
-        { spotId:'d6_shishimaru', time:'18:30', title:'特急返名站 → 麵家 獅子丸 ＆ 高島屋 1F 艾許奶油甜點取貨', geoKey:'takashimaya', desc:'週四晚間人潮較少，吃完獅子丸白湯拉麵後，19:00–20:00 順路到高島屋 1F 購買名古屋限定 ÉCHIRÉ 艾許奶油費南雪與伴手禮盒（旅途必需補貨為主，不繞遠路逛街）。', highlights:['高島屋 1F ÉCHIRÉ 艾許奶油名古屋限定餅乾與費南雪極搶手'] }
+        { spotId:'d7_miyagawa', time:'08:00', title:'宮川朝市 ＆ JR 飛驒古川《你的名字》白壁土藏街', geoKey:'hida_furukawa', desc:'早晨逛宮川朝市吃飛驒牛肉包與手燒仙貝，憑飛驒 3 日套票免費搭 JR 15 分鐘北上飛驒古川，在靜謐雪巷感受飛驒匠人文化。', highlights:['宮川朝市為日本三大朝市之一，早上 8–10 點攤位最齊全','車站天橋可拍電影同款 JR 特急月台視角'] },
+        { spotId:'d7_shishimaru', time:'17:30', title:'返名站領回大行李 → 麵家 獅子丸 ＆ 高島屋 1F 艾許奶油甜點取貨', geoKey:'takashimaya', desc:'搭特急返抵名古屋站領回寄放的大行李箱，吃完獅子丸白湯拉麵後，順路到高島屋 1F 購買名古屋限定 ÉCHIRÉ 艾許奶油費南雪與伴手禮盒。', highlights:['高島屋 1F ÉCHIRÉ 艾許奶油名古屋限定餅乾與費南雪極搶手'] },
+        { spotId:'d7_kanayama', time:'20:00', title:'Check-in：名古屋金山酒店（2/26–2/28 連住最後 2 晚）', geoKey:'kanayama', desc:'從名站搭 JR 或名鐵僅 1 站（3 分鐘）抵達金山綜合站，入住「名古屋金山酒店」。金山匯集 JR、名鐵、地下鐵共 8 線，後天直奔機場超順路！', highlights:['金山站為名古屋第三大都心，夜晚超商熟食與新鮮草莓選擇多','周邊推薦深夜居酒屋「熊貓商店（金山站東口）」'] }
       ]
     },
     {
-      day:7, date:'2027-02-26', wd:'五', title:'熱田神宮千年森林・白鳥庭園・金山生活圈＆味仙台灣拉麵',
-      stations:['JR 名古屋站','金山站','神宮前站'],
+      day:8, date:'2027-02-27', wd:'六', title:'熱田神宮・岐阜金華山纜車 → 15:40 必衝三輪神社 → 大須觀音＆黑豚屋',
+      stations:['金山站','神宮前站','JR 岐阜站','上前津站'],
       events:[
-        { spotId:'d7_atsuta', time:'09:00', title:'熱田神宮（草薙神劍傳說・千年大楠神木）', geoKey:'atsuta', desc:'搭名鐵至神宮前站，漫步參天檜木參道參拜本宮，並於寶物館／草薙館體驗舉起武士刀重量。', highlights:['站旁即有「蝦仙貝之里」專櫃，可先試吃再決定機場買幾包','午餐推薦神宮旁百年名店「宮きしめん」寬扁麵'] },
-        { spotId:'d7_shirotori', time:'13:00', title:'白鳥庭園（池泉迴遊式日本庭園）＆ 金山 8 線生活圈', geoKey:'shirotori', desc:'熱田步行可達的靜謐雪吊松庭園，下午繞經金山站（JR/名鐵/地下鐵 8 線共構樞紐）超市補給水果草莓。', highlights:['金山站為名古屋第三大都心，夜晚超商熟食與新鮮草莓選擇多'] },
-        { spotId:'d7_misen', time:'19:00', title:'晚餐：味仙 矢場店（元祖名古屋台灣拉麵）', geoKey:'sakae_tower', desc:'名古屋人發明的辣味肉燥韭菜中華拉麵＋青菜炒蒜泥＋手羽先，火辣過癮！', highlights:['辣度偏高，怕辣可點「アメリカン（美式微辣）」'] }
+        { spotId:'d8_atsuta', time:'08:30', title:'從金山站出發 1 站直抵「熱田神宮」（千年大楠與草薙神劍）', geoKey:'atsuta', desc:'住名古屋金山酒店的絕佳優勢：搭名鐵僅 1 站（2 分鐘）即達神宮前站，清晨參拜參天檜木參道！', highlights:['站旁即有「蝦仙貝之里」專櫃，可先試吃再決定機場買幾包'] },
+        { spotId:'d8_gifu', time:'10:30', title:'JR 新快速往岐阜 → 金華山纜車＆長良川川原町（泉屋香魚）', geoKey:'kinkazan', desc:'登金華山看織田信長居城「岐阜城」360° 濃尾平原絕景與山頂台灣松鼠村，下山走訪正法寺岐阜大佛與川原町泉屋香魚料理。', highlights:['若順道參拜金神社，注意投幣扭蛋機部分不收 2024 新鈔'] },
+        { spotId:'d8_miwa', time:'15:40', title:'返名古屋 → 15:40 第一站必衝「三輪神社」（17:00 關門）→ 大須＆黑豚屋', geoKey:'miwa_shrine', desc:'17:00 關門前先參拜三輪神社幸福兔，接著漫步大須觀音與萬松寺通，晚餐大啖「黑豚屋 らむちぃ」青蔥味噌豬排後搭名城線 3 站回金山酒店！', highlights:['社內撫摸「幸福うさぎ（幸福兔）」據說能帶來良緣好運','大須藥妝看到合理價格直接入手，免連跑多家比價省體力'] }
       ]
     },
     {
-      day:8, date:'2027-02-27', wd:'六', title:'岐阜金華山纜車＋大佛 → 15:40 必衝三輪神社 → 大須觀音＆黑豚屋',
-      stations:['JR 名古屋站','JR 岐阜站','上前津站'],
+      day:9, date:'2027-02-28', wd:'日', title:'金山站直搭名鐵赴機場 → 常滑招財貓 / T1 4F 美食伴手禮・T2 波音 787 → 返台',
+      stations:['金山站','常滑站','中部國際機場站'],
       events:[
-        { spotId:'d8_gifu', time:'09:00', title:'JR 新快速往岐阜（20 分）→ 金華山纜車＆長良川川原町', geoKey:'kinkazan', desc:'登金華山看織田信長居城「岐阜城」360° 濃尾平原絕景與山頂台灣松鼠村，下山走訪正法寺岐阜大佛與川原町泉屋香魚料理。', highlights:['若順道參拜金神社，注意投幣扭蛋機部分不收 2024 新鈔'] },
-        { spotId:'d8_miwa', time:'15:40', title:'14:45 搭 JR 返名站 → 15:40 第一站必衝「三輪神社」（17:00 關門）', geoKey:'miwa_shrine', desc:'矢場町／大須極人氣「結緣兔子」與御守神社，務必在 17:00 關門前先參拜拍照。', highlights:['社內撫摸「幸福うさぎ（幸福兔）」據說能帶來良緣好運'] },
-        { spotId:'d8_osu', time:'17:15', title:'大須觀音・萬松寺通散步 → 晚餐「黑豚屋 らむちぃ」', geoKey:'osu_kannon', desc:'參拜大須觀音、品嚐小倉紅豆點心，晚餐大口吃鋪滿鮮切青蔥絲的味噌炸豬排！', highlights:['大須藥妝看到合理價格直接入手，免連跑多家比價省體力'] }
-      ]
-    },
-    {
-      day:9, date:'2027-02-28', wd:'日', title:'名鐵 μ-SKY 赴機場 → 常滑招財貓 / T1 4F 美食伴手禮・T2 波音 787 → 返台',
-      stations:['名鐵名古屋站','常滑站','中部國際機場站'],
-      events:[
-        { spotId:'d9_tokoname', time:'09:30', title:'退房寄行李或空手順遊「常滑陶瓷散步道」（選配）', geoKey:'tokoname', desc:'早起可搭名鐵 34 分到常滑看 3.8m 巨大招財貓「とこにゃん」與土管坂（週三部分展館休，週日全開！）；或直接進機場悠閒享用美食與伴手禮。', highlights:['提醒：散步道石板窄坡不適合拖大行李，務必先寄站內或直接進機場'] },
+        { spotId:'d9_tokoname', time:'09:30', title:'名古屋金山酒店退房 → 名鐵常滑線順遊「常滑陶瓷散步道」（選配）', geoKey:'tokoname', desc:'從金山站搭名鐵常滑線（比從名站更近省車資！）約 30 分到常滑看 3.8m 巨大招財貓「とこにゃん」與土管坂（週日全開！）；或直接進機場悠閒享用美食與伴手禮。', highlights:['提醒：散步道石板窄坡不適合拖大行李，務必先寄站內或直接進機場'] },
         { spotId:'d9_ngo_shop', time:'11:30', title:'中部機場 T1 4F 藍天城美食＆伴手禮（蝦仙貝之里・雞三和・退稅確認）', geoKey:'ngo', desc:'先衝 4F 提燈橫丁買「蝦仙貝之里綜合包」、吃雞三和親子丼與宮きしめん寬麵；若適用 2026/11 新制退稅，託運前務必帶完整免稅商品至海關端末刷護照核驗！', highlights:['出境安檢後左邊伴手禮店可補買機場限定蝦餅、白色戀人、薯條三兄弟、奶油起司脆餅','Lawson 可買最後一瓶明治奶茶'] },
         { spotId:'d9_fod', time:'13:30', title:'T2「FLIGHT OF DREAMS」波音 787 原型機巡禮 → 返台航班', geoKey:'fod', desc:'步行約 10 分前往 T2 旁免費參觀 35% 零件為名古屋製造的 Boeing 787 一號機，再返航廈登機返台。', highlights:['Flight Park 10:00–17:00 免費入場，可在 Seattle Terrace 喝咖啡看飛機'] }
       ]
@@ -1319,8 +1295,8 @@ window.TRIP_DATA = {
   ],
 
   DAY5_PLAN_B: {
-    b1: { title:'【路線 B-1】平湯之森深度泡湯 ＋ 恆溫 12°C 飛驒大鍾乳洞（冰之溪谷）', desc:'若新穗高纜車因強風（>15m/s）停駛，搭同路線濃飛巴士至平湯之森泡湯後，中停「鍾乳洞口」參觀冬季限定巨大冰柱群，現省纜車費 ¥3,800，18:30 照常回高山吃味藏天国！' },
-    b2: { title:'【路線 B-2】憑飛驒套票免費搭 JR 南下「下呂溫泉 ＆ 下呂合掌村」', desc:'憑 JR 東海飛驒自由乘車券免費搭乘普通或特急自由席南下日本三大名泉「下呂溫泉」，逛溫泉寺、噴泉池與下呂合掌村，傍晚再免費搭回高山慶生。' },
+    b1: { title:'【路線 B-1】平湯之森深度泡湯 ＋ 恆溫 12°C 飛驒大鍾乳洞（冰之溪谷）', desc:'若 Day 6 新穗高纜車因強風（>15m/s）停駛，搭同路線濃飛巴士至平湯之森泡湯後，中停「鍾乳洞口」參觀冬季限定巨大冰柱群，現省纜車費 ¥3,800！' },
+    b2: { title:'【路線 B-2】憑飛驒套票免費搭 JR 南下「下呂溫泉 ＆ 下呂合掌村」', desc:'憑 JR 東海飛驒自由乘車券免費搭乘普通或特急自由席南下日本三大名泉「下呂溫泉」，逛溫泉寺、噴泉池與下呂合掌村，傍晚再免費搭回高山。' },
     events: [
       { spotId:'d5b_hirayu', time:'09:00', title:'Plan B：平湯之森 16 座露天風呂雪見泡湯', geoKey:'hirayu_mori', desc:'改搭濃飛巴士至平湯溫泉站，悠閒享受乳白色硫磺泉與飛驒牛朴葉味噌定食。', highlights:['平湯之森男女合計 16 座森林露天浴池，飄雪氣氛絕佳'] },
       { spotId:'d5b_cave', time:'13:00', title:'Plan B：飛驒大鍾乳洞（冬季限定冰之溪谷）或 JR 南下下呂溫泉', geoKey:'hida_cave', desc:'中停參觀全長 800 公尺鐘乳洞與戶外 30 公尺巨大冰柱；或憑飛驒套票免費搭 JR 至下呂溫泉街散步。', highlights:['洞內恆溫 12°C 避風雪，完全不受高空強風影響'] },
@@ -1330,33 +1306,34 @@ window.TRIP_DATA = {
 
   HIDA_PASS_CARDS: [
     { t:'1. 名古屋 ⇄ 高山 特急「ひだ」指定席來回', d:'單買來回約 ¥12,000，本套票全包僅 ¥12,370，D1 務必於 JR 名古屋站人工窗口劃「左側 A 席」。' },
-    { t:'2. JR 自由區間 3 日無限搭', d:'涵蓋飛驒金山～下呂～高山～飛驒古川。Day 6 免費往返飛驒古川；Day 5 強風停駛亦可免費南下下呂溫泉！' },
+    { t:'2. JR 自由區間 3 日無限搭', d:'涵蓋飛驒金山～下呂～高山～飛驒古川。Day 7 早上免費往返飛驒古川；遇纜車停駛亦可免費南下下呂溫泉！' },
     { t:'3. 免費兌換「高山＆新穗高 2 日巴士券」', d:'憑套票附帶之巴士引換券至高山濃飛巴士總站兌換，高山⇄平湯⇄新穗高（單程原價 ¥2,200）2 日無限搭乘，免搶票直接排隊上車。' }
   ],
 
   TRANSIT_LINES: [
-    { id:'tl_musky', name:'名鐵機場線 μ-SKY / 特急', route:'NGO ⇄ 名鐵名古屋 / 金山', note:'28 分直達名站，特別車廂 +¥450', url:'https://www.meitetsu.co.jp/train/' },
+    { id:'tl_musky', name:'名鐵機場線 μ-SKY / 特急', route:'NGO ⇄ 金山 / 名鐵名古屋', note:'金山站直達機場最快 24 分，特別車廂 +¥450', url:'https://www.meitetsu.co.jp/train/' },
     { id:'tl_hida', name:'JR 特急「ひだ（飛驒號）」', route:'名古屋 ⇄ 岐阜 ⇄ 下呂 ⇄ 高山', note:'冬季大雪偶有延誤，行前先看運行標記', url:'https://traininfo.jr-central.co.jp/zairaisen/' },
     { id:'tl_nohi', name:'濃飛巴士（高山–新穗高線）', route:'高山總站 ⇄ 平湯溫泉 ⇄ 新穗高', note:'約 1h45m，每站有 H 編號廣播', url:'https://www.nouhibus.co.jp/' },
     { id:'tl_ropeway', name:'新穗高雙層纜車（第1・第2）', route:'新穗高溫泉 ⇄ 西穗高口 2,156m', note:'強風 (>15m/s) 最易停駛，停駛秒切 Plan B', url:'https://shinhotaka-ropeway.jp/' },
     { id:'tl_subway', name:'名古屋市營地下鐵（全線）', route:'東山線・名城線・櫻通線・鶴舞線', note:'週末/每月8日環保券 ¥620；24H 券 ¥760', url:'https://www.kotsu.city.nagoya.jp/' },
-    { id:'tl_inuyama', name:'名鐵犬山線・JR 東海道線', route:'名古屋 ⇄ 犬山 / 岐阜', note:'犬山城下町套票划算；JR 往岐阜僅 20 分', url:'https://www.meitetsu.co.jp/' }
+    { id:'tl_inuyama', name:'名鐵犬山線・JR 東海道線', route:'名古屋 / 金山 ⇄ 犬山 / 岐阜', note:'犬山城下町套票划算；JR 往岐阜僅 20 分', url:'https://www.meitetsu.co.jp/' }
   ],
 
   TRANSPORT_ROWS: [
     { d:'D1', seg:'NGO 機場 → 名鐵名古屋（μ-SKY）', cost:1430, pay:'現金 / 櫃檯購票' },
     { d:'D2', seg:'名鐵犬山城下町套票（含門票優惠）', cost:1630, pay:'名鐵窗口 / 現金刷卡' },
-    { d:'D3', seg:'名古屋市營地下鐵 24 小時券', cost:760, pay:'地下鐵中文大螢幕售票機' },
-    { d:'D4–6', seg:'JR 東海「飛騨エリアフリーきっぷ」3日', cost:12370, pay:'JR 名古屋全線人工窗口' },
-    { d:'D5', seg:'新穗高第1・第2雙層纜車來回票', cost:3800, pay:'纜車站現場（或出示套票折價）' },
-    { d:'D7–8', seg:'名古屋環保券＋JR 岐阜來回＋大須地下鐵', cost:640, pay:'實體 manaca / 現金' },
-    { d:'D9', seg:'名鐵名古屋 → 常滑 → NGO 機場', cost:750, pay:'實體 manaca（餘額儲足）' }
+    { d:'D3–4', seg:'名古屋市營地下鐵 24 小時券', cost:760, pay:'地下鐵中文大螢幕售票機' },
+    { d:'D5–7', seg:'JR 東海「飛騨エリアフリーきっぷ」3日', cost:12370, pay:'JR 名古屋全線人工窗口' },
+    { d:'D6', seg:'新穗高第1・第2雙層纜車來回票', cost:3800, pay:'纜車站現場（或出示套票折價）' },
+    { d:'D8', seg:'金山⇄神宮前＋JR 岐阜來回＋大須地下鐵', cost:640, pay:'實體 manaca / 現金' },
+    { d:'D9', seg:'名鐵金山 → 常滑 → NGO 機場', cost:750, pay:'實體 manaca（餘額儲足）' }
   ],
 
   HOTELS: [
-    { name:'名站大本營（推薦：VIA INN 名古屋站前椿町 / 里士滿新幹線口）', nights:'5 晚（2/20–2/22 ＋ 2/25–2/28）', cost:'¥60,000（¥12,000/晚）', geoKey:'meitetsu_nagoya', url:'https://www.viainn.com/nagoya-t/', tips:'西口步行 5 分即達新幹線口與 Bic Camera，旁邊就是 24H MaxValu 超市與千里馬藥局。續住優先詢問 D4–D6 免費寄放大行李！', amenities:'周邊：24H MaxValu 超市、FamilyMart、Lawson、投幣洗衣機於館內 3F/4F。' },
-    { name:'THE TOWER HOTEL NAGOYA（名古屋電視塔精品奢華宿）', nights:'1 晚（2/22 週一平日特選）', cost:'¥81,400（省逾 NT$4,000）', geoKey:'sakae_tower', url:'https://thetowerhotel.jp/', tips:'選週一入住避開週末高價，正居久屋大通公園綠洲核心，夜景無敵。只帶輕便過夜包入住，次日回名站搭飛驒號。', amenities:'周邊：榮地下街美食、綠洲 21、便利商店步行 2 分。' },
-    { name:'Hotel and Spa Gift TAKAYAMA（高山溫泉連住宿）', nights:'2 晚（2/23–2/25 含 2/24 🎂生日夜）', cost:'¥30,000（¥15,000/晚）', geoKey:'takayama_st', url:'https://www.gift-takayama.com/', tips:'距 JR 高山站與濃飛巴士總站步行 5 分內，頂樓備有天然溫泉露天風呂，早出晚歸搭巴士衝新穗高最省力！', amenities:'周邊：駿河屋超市、全家超商、味藏天国步行 6 分；館內附投幣洗衣烘衣機。' }
+    { name:'Nikko Style Nagoya（名古屋日航尚格酒店）', nights:'3 晚（2/20–2/23｜N1–N3 已預訂）', cost:'¥36,000（預估 ¥12,000/晚）', geoKey:'nikko_style', url:'https://nagoya.nikkostyle.jp/', tips:'名站與國際中心站之間，大廳設有自家烘焙 TRUNK COFFEE 吧台與寬敞設計客房，步行 3 分即達 KAKO 花車本店。', amenities:'周邊：步行 3 分 KAKO 花車本店、柳橋中央市場、FamilyMart、24H 投幣洗衣設施。' },
+    { name:'THE TOWER HOTEL NAGOYA（名古屋電視塔精品奢華宿）', nights:'1 晚（2/23–2/24｜N4 已預訂）', cost:'¥81,400（已預訂）', geoKey:'sakae_tower', url:'https://thetowerhotel.jp/', tips:'2/23 上午從 Nikko Style 退房後，將大行李鎖進 JR 名古屋站大型寄物櫃（3 天），只帶過夜包入住登錄文化財鐵塔 4 樓以上藝術客房。', amenities:'周邊：久屋大通公園、綠洲 21、榮地下街美食、便利商店步行 2 分。' },
+    { name:'Hotel and Spa Gift TAKAYAMA（高山溫泉連住宿）', nights:'2 晚（2/24–2/26｜N5–N6 含 2/24 🎂生日夜已預訂）', cost:'¥30,000（預估 ¥15,000/晚）', geoKey:'takayama_st', url:'https://www.gift-takayama.com/', tips:'2/24 生日當天北上連住 2 晚！距 JR 高山站與濃飛巴士總站步行 5 分內，頂樓備有天然溫泉露天風呂，早出晚歸衝新穗高最省力。', amenities:'周邊：駿河屋超市、全家超商、味藏天国步行 6 分；館內附投幣洗衣烘衣機。' },
+    { name:'名古屋金山酒店（Nagoya Kanayama Hotel）', nights:'2 晚（2/26–2/28｜N7–N8 已預訂）', cost:'¥24,000（預估 ¥12,000/晚）', geoKey:'kanayama', url:'https://www.kanayama-hotel.co.jp/', tips:'2/26 返抵名古屋站領回大行李箱後，搭 JR/名鐵 1 站（3 分鐘）入住金山 8 線樞紐，往熱田神宮 1 站、最後一天直搭名鐵赴 NGO 機場超順路！', amenities:'周邊：金山綜合站商場、24H 超市、藥妝店、熊貓商店深夜居酒屋。' }
   ],
 
   NGO_SHOPPING: [
@@ -1369,7 +1346,7 @@ window.TRIP_DATA = {
   FOOD_COMPARES: [
     { cat:'味噌豬排', pick:'矢場とん / 黑豚屋 らむちぃ（大須青蔥巨量版）', avoid:'未避開尖峰時段的百貨美食街（18:30 常排 1 小時，建議 17:00 前入座）' },
     { cat:'鰻魚飯三吃', pick:'あつた蓬莱軒 / まるや本店（名站即可吃）', avoid:'太晚去已售罄打烊的小店' },
-    { cat:'名古屋早餐', pick:'KAKO 花車本店 / 客美多（點飲料送紅豆厚片吐司）', avoid:'10:55 才到（多數早餐優惠 11:00 結束）' },
+    { cat:'名古屋早餐', pick:'KAKO 花車本店（Nikko Style 旁 3 分）/ 客美多（點飲料送紅豆厚片吐司）', avoid:'10:55 才到（多數早餐優惠 11:00 結束）' },
     { cat:'高山飛驒牛', pick:'味蔵天国（JA直營CP值最高）/ こって牛壽司', avoid:'觀光主街價格虛高卻非 A5 的無名燒肉店' },
     { cat:'名古屋炸雞翅', pick:'世界の山ちゃん（重胡椒辛香）/ 風來坊（甘甜芝麻）', avoid:'忽略每人低消一杯飲料規定而驚訝帳單' },
     { cat:'台灣拉麵＆甜品', pick:'味仙 矢場店 / HARBS 榮本店（蛋糕超大塊）', avoid:'空腹挑戰味仙原味大辣（請點美式微辣）' }
@@ -1377,26 +1354,26 @@ window.TRIP_DATA = {
 
   FOODS: [
     { id:'f01', name:'矢場とん 名古屋站エスカ店', area:'名古屋', cat:'味噌豬排', day:1, note:'鐵板濃郁八丁味噌豬排，D1 首夜必吃', lat:35.17040, lng:136.88050 },
-    { id:'f02', name:'喫茶店 KAKO 花車本店', area:'名古屋', cat:'早餐喫茶', day:2, note:'香緹鮮奶油＋紅豆＋四種果醬厚片吐司', lat:35.17010, lng:136.89020 },
+    { id:'f02', name:'喫茶店 KAKO 花車本店', area:'名古屋', cat:'早餐喫茶', day:2, note:'距 Nikko Style Nagoya 步行 3 分！香緹鮮奶油＋紅豆＋四種果醬厚片', lat:35.17010, lng:136.89020 },
     { id:'f03', name:'あつた蓬莱軒 神宮店', area:'名古屋', cat:'鰻魚飯三吃', day:2, note:'創業 150 年ひつまぶし炭火香第一名', lat:35.12550, lng:136.90980 },
     { id:'f04', name:'世界の山ちゃん 榮店', area:'名古屋', cat:'胡椒手羽先', day:3, note:'幻之胡椒脆皮雞翅，配生啤最對味', lat:35.16820, lng:136.90890 },
-    { id:'f05', name:'麵家 獅子丸（名站）', area:'名古屋', cat:'雞白湯拉麵', day:6, note:'伊勢龍蝦湯＆松露風味人氣排隊店', lat:35.17180, lng:136.87940 },
-    { id:'f06', name:'味仙 矢場店', area:'名古屋', cat:'台灣拉麵', day:7, note:'名古屋靈魂中華料理，必點青菜炒蒜與微辣拉麵', lat:35.16360, lng:136.90680 },
+    { id:'f05', name:'麵家 獅子丸（名站）', area:'名古屋', cat:'雞白湯拉麵', day:7, note:'伊勢龍蝦湯＆松露風味人氣排隊店', lat:35.17180, lng:136.87940 },
+    { id:'f06', name:'味仙 矢場店', area:'名古屋', cat:'台灣拉麵', day:8, note:'名古屋靈魂中華料理，必點青菜炒蒜與微辣拉麵', lat:35.16360, lng:136.90680 },
     { id:'f07', name:'黑豚屋 らむちぃ（大須）', area:'名古屋', cat:'味噌豬排', day:8, note:'D8 晚餐！滿山滿谷鮮切青蔥絲配酥脆豬排', lat:35.16120, lng:136.90620 },
-    { id:'f08', name:'HARBS 榮本店', area:'名古屋', cat:'水果千層蛋糕', day:3, note:'發源於名古屋！分量超大又新鮮的水果千層', lat:35.17190, lng:136.90910 },
-    { id:'f09', name:'宮きしめん 神宮店', area:'名古屋', cat:'寬扁麵', day:7, note:'熱田神宮森林露天座位吸溜寬扁柴魚烏龍麵', lat:35.12820, lng:136.90840 },
-    { id:'f10', name:'まるや本店 名站店', area:'名古屋', cat:'鰻魚飯三吃', day:6, note:'名鐵百貨內免遠跑即可享用的高水準鰻魚飯', lat:35.16990, lng:136.88320 },
-    { id:'f11', name:'ÉCHIRÉ 艾許奶油（高島屋 1F）', area:'名古屋', cat:'伴手禮甜點', day:6, note:'名古屋限定！法國 AOP 發酵奶油餅乾＆費南雪', lat:35.17145, lng:136.88255 },
+    { id:'f08', name:'HARBS 榮本店', area:'名古屋', cat:'水果千層蛋糕', day:4, note:'發源於名古屋！分量超大又新鮮的水果千層', lat:35.17190, lng:136.90910 },
+    { id:'f09', name:'宮きしめん 神宮店', area:'名古屋', cat:'寬扁麵', day:8, note:'熱田神宮森林露天座位吸溜寬扁柴魚烏龍麵', lat:35.12820, lng:136.90840 },
+    { id:'f10', name:'まるや本店 名站店', area:'名古屋', cat:'鰻魚飯三吃', day:7, note:'名鐵百貨內免遠跑即可享用的高水準鰻魚飯', lat:35.16990, lng:136.88320 },
+    { id:'f11', name:'ÉCHIRÉ 艾許奶油（高島屋 1F）', area:'名古屋', cat:'伴手禮甜點', day:7, note:'名古屋限定！法國 AOP 發酵奶油餅乾＆費南雪', lat:35.17145, lng:136.88255 },
     { id:'f12', name:'コンパル（Konparu）大須本店', area:'名古屋', cat:'炸蝦三明治', day:8, note:'老派昭和喫茶，現炸大蝦高麗菜三明治絕配', lat:35.16020, lng:136.90220 },
-    { id:'f13', name:'熊貓商店（金山站東口）', area:'名古屋', cat:'深夜居酒屋', day:7, note:'開到凌晨 2 點！脆皮煎餃與五花肉醬炒高麗菜', lat:35.14320, lng:136.90190 },
+    { id:'f13', name:'熊貓商店（名古屋金山酒店旁）', area:'名古屋', cat:'深夜居酒屋', day:7, note:'開到凌晨 2 點！住金山酒店宵夜首選脆皮煎餃', lat:35.14320, lng:136.90190 },
     { id:'f14', name:'味蔵天国（JA 全農直營）', area:'高山・新穗高・古川', cat:'A5 飛驒牛燒肉', day:5, note:'D5 生日大餐！厚切飛驒牛CP值天花板', lat:36.14220, lng:137.25080 },
-    { id:'f15', name:'麺屋しらかわ（高山）', area:'高山・新穗高・古川', cat:'高山拉麵', day:4, note:'黑胡椒醬油細捲麵，雪夜暖胃排隊名店', lat:36.14390, lng:137.25540 },
-    { id:'f16', name:'坂口屋 / こって牛（上三之町）', area:'高山・新穗高・古川', cat:'飛驒牛握壽司', day:4, note:'A5 炙燒握壽司放仙貝盤上連盤子一起吃', lat:36.14210, lng:137.25980 },
-    { id:'f17', name:'宮川朝市 飛驒牛肉包＆花生糖', area:'高山・新穗高・古川', cat:'早市小吃', day:6, note:'D6 早起 350m 河岸散步吃肉包、買無添加花生糖', lat:36.14490, lng:137.25790 },
-    { id:'f18', name:'喫茶 バグパイプ（Bagpipe）', area:'高山・新穗高・古川', cat:'復古喫茶', day:4, note:'老街旁溫暖咖啡館，歇腳避寒喝手沖', lat:36.14150, lng:137.25880 },
-    { id:'f19', name:'西穗高口 山頂咖啡廳', area:'高山・新穗高・古川', cat:'雪峰熱飲', day:5, note:'2,156m 雪嶺看阿爾卑斯喝熱可可＆可頌', lat:36.28450, lng:137.58920 },
-    { id:'f20', name:'平湯之森 食事處 もみの木', area:'高山・新穗高・古川', cat:'泡湯定食', day:5, note:'泡完露天溫泉吃飛驒牛朴葉味噌定食', lat:36.18890, lng:137.54990 },
-    { id:'f21', name:'大福や（飛驒古川）', area:'高山・新穗高・古川', cat:'在地麵食', day:6, note:'古川白壁街暖心蕎麥麵與五平餅', lat:36.23610, lng:137.18820 },
+    { id:'f15', name:'麺屋しらかわ（高山）', area:'高山・新穗高・古川', cat:'高山拉麵', day:6, note:'黑胡椒醬油細捲麵，雪夜暖胃排隊名店', lat:36.14390, lng:137.25540 },
+    { id:'f16', name:'坂口屋 / こって牛（上三之町）', area:'高山・新穗高・古川', cat:'飛驒牛握壽司', day:5, note:'A5 炙燒握壽司放仙貝盤上連盤子一起吃', lat:36.14210, lng:137.25980 },
+    { id:'f17', name:'宮川朝市 飛驒牛肉包＆花生糖', area:'高山・新穗高・古川', cat:'早市小吃', day:7, note:'D7 早起 350m 河岸散步吃肉包、買無添加花生糖', lat:36.14490, lng:137.25790 },
+    { id:'f18', name:'喫茶 バグパイプ（Bagpipe）', area:'高山・新穗高・古川', cat:'復古喫茶', day:5, note:'老街旁溫暖咖啡館，歇腳避寒喝手沖', lat:36.14150, lng:137.25880 },
+    { id:'f19', name:'西穗高口 山頂咖啡廳', area:'高山・新穗高・古川', cat:'雪峰熱飲', day:6, note:'2,156m 雪嶺看阿爾卑斯喝熱可可＆可頌', lat:36.28450, lng:137.58920 },
+    { id:'f20', name:'平湯之森 食事處 もみの木', area:'高山・新穗高・古川', cat:'泡湯定食', day:6, note:'泡完露天溫泉吃飛驒牛朴葉味噌定食', lat:36.18890, lng:137.54990 },
+    { id:'f21', name:'大福や（飛驒古川）', area:'高山・新穗高・古川', cat:'在地麵食', day:7, note:'古川白壁街暖心蕎麥麵與五平餅', lat:36.23610, lng:137.18820 },
     { id:'f22', name:'本町通 五平餅＆醬油烤丸子', area:'犬山・岐阜', cat:'江戶茶點', day:2, note:'犬山城下町邊走邊吃刷滿赤味噌的五平餅', lat:35.38210, lng:136.94030 },
     { id:'f23', name:'牛太郎 握壽司（犬山）', area:'犬山・岐阜', cat:'高CP壽司', day:2, note:'城下町超人氣實惠現握壽司', lat:35.38120, lng:136.94050 },
     { id:'f24', name:'如庵茶室 抹茶＆季節和菓子', area:'犬山・岐阜', cat:'國寶茶點', day:2, note:'在有樂苑靜謐庭園細品正宗抹茶配和菓子', lat:35.38690, lng:136.94420 },
@@ -1407,42 +1384,43 @@ window.TRIP_DATA = {
 
   LORES: [
     { d:1, title:'中部國際機場 (NGO) 海上空港與波音 787 緣分', text:'建於伊勢灣人工島上的セントレア常年入選世界最佳區域機場。因為愛知縣是日本航太重鎮，T2 旁永久展示著高達 35% 零件在名古屋製造的波音 787 初號原型機。', geoKey:'ngo' },
-    { d:1, title:'金山站：名古屋第三大都心與 8 線共構秘訣', text:'相較動線龐大易迷路的 JR 名古屋站，金山站整合 JR、名鐵與市營地下鐵共 8 條線路，南北口超市與美食齊全，是內行旅人兼顧交通與生活感的秘密基地。', geoKey:'kanayama' },
+    { d:1, title:'Nikko Style Nagoya 與堀川納屋橋咖啡文化', text:'日航酒店集團旗下首間生活風格精品飯店，座落於名古屋站與伏見之間的堀川水岸旁，館內設計融入尾張傳統工藝與在地職人手沖咖啡文化。', geoKey:'nikko_style' },
     { d:2, title:'國寶犬山城：現存 12 天守中最古老的木造天守', text:'建於 1537 年、躲過戰火與明治廢城令，至今保留原木結構與成瀨家歷代守護。登頂可 360 度俯瞰木曾川與濃尾平原。', geoKey:'inuyama_castle' },
     { d:2, title:'三光稻荷與針綱神社：洗錢與犬山護城信仰', text:'針綱神社為城主歷代祈願安產與勝運之地，旁邊的三光稻荷則因「倍增洗錢池」與粉紅愛心繪馬成為城下町最熱鬧的結緣祈財點。', geoKey:'sanko_inari' },
     { d:2, title:'有樂苑「如庵」：織田信長親弟設計的國寶茶室', text:'織田有樂齋於京都建仁寺正傳院創建，後經名鐵集團移築至犬山。竹格子「有樂窗」與塗牆古曆壁紙極具茶道美學。', geoKey:'urakuen' },
     { d:3, title:'名古屋城與 10 年精準復原的「本丸御殿」', text:'德川家康於 1610 年下令天下普請築城。二戰空襲燒毀後，官方耗時 10 年以傳統工法與岩手縣捐贈月山松完整重現「表書院」與將軍專用「上洛殿」。', geoKey:'nagoya_castle' },
-    { d:3, title:'中部電力 MIRAI TOWER（舊名古屋電視塔）', text:'1954 年完工的日本最早集約電波鐵塔，2020 年變身為世界罕見的國家登錄文化財塔內精品飯店 THE TOWER HOTEL NAGOYA。', geoKey:'sakae_tower' },
-    { d:4, title:'高山陣屋：日本唯一完整保存的江戶代官所', text:'飛驒山林盛產良木與金銀，德川幕府將飛驒收為天領（直轄地），於高山設立陣屋。屋內「真向兔」釘隱象徵勤勉與豐饒。', geoKey:'takayama_jinya' },
-    { d:4, title:'上三之町老街與酒造門前的「杉玉」', text:'黑格子町屋兩側水渠清澈流淌，傳統酒藏懸掛綠色杉葉球（杉玉）代表新酒釀成，隨時間轉為枯茶色標示熟成程度。', geoKey:'sanmachi' },
-    { d:5, title:'新穗高雙層纜車與 2,156m 雪之迴廊', text:'跨越 1,039 公尺垂直落差直抵西穗高口，冬季積雪高達數公尺鑿出「雪之迴廊」，晴日可見槍岳與笠岳群峰。', geoKey:'nishihotakaguchi' },
-    { d:5, title:'平湯之森：奧飛驒最古老的合掌湯泉鄉', text:'傳說武田軍團受白猿引導發現的神湯，擁有男女合計 16 座森林環繞的露天岩石風呂，冬季邊賞雪邊泡湯是極致享受。', geoKey:'hirayu_mori' },
-    { d:6, title:'飛驒古川白壁土藏與鯉魚水渠', text:'相較高山的熱鬧，古川保留了沉穩的白牆倉庫與瀨戶川木匠街廓，也是動畫電影《你的名字》取材的經典車站天橋原型。', geoKey:'hida_furukawa' },
-    { d:7, title:'熱田神宮與日本三大神器「草薙神劍」', text:'供奉三神器之一草薙劍（不公開本體），1,900 年歷史的森林覆蓋近 6 萬坪，社內樹齡逾千年的大楠神木深受敬仰。', geoKey:'atsuta' },
-    { d:7, title:'白鳥庭園：以水故事串聯中部地理的迴遊名園', text:'庭園以御嶽山為源頭、木曾川為溪流、伊勢灣為大池，完美濃縮中部山海地貌，冬季「雪吊」護松繩網最具北國風情。', geoKey:'shirotori' },
+    { d:4, title:'中部電力 MIRAI TOWER（舊名古屋電視塔）', text:'1954 年完工的日本最早集約電波鐵塔，2020 年變身為世界罕見的國家登錄文化財塔內精品飯店 THE TOWER HOTEL NAGOYA。', geoKey:'sakae_tower' },
+    { d:5, title:'高山陣屋：日本唯一完整保存的江戶代官所', text:'飛驒山林盛產良木與金銀，德川幕府將飛驒收為天領（直轄地），於高山設立陣屋。屋內「真向兔」釘隱象徵勤勉與豐饒。', geoKey:'takayama_jinya' },
+    { d:5, title:'上三之町老街與酒造門前的「杉玉」', text:'黑格子町屋兩側水渠清澈流淌，傳統酒藏懸掛綠色杉葉球（杉玉）代表新酒釀成，隨時間轉為枯茶色標示熟成程度。', geoKey:'sanmachi' },
+    { d:6, title:'新穗高雙層纜車與 2,156m 雪之迴廊', text:'跨越 1,039 公尺垂直落差直抵西穗高口，冬季積雪高達數公尺鑿出「雪之迴廊」，晴日可見槍岳與笠岳群峰。', geoKey:'nishihotakaguchi' },
+    { d:6, title:'平湯之森：奧飛驒最古老的合掌湯泉鄉', text:'傳說武田軍團受白猿引導發現的神湯，擁有男女合計 16 座森林環繞的露天岩石風呂，冬季邊賞雪邊泡湯是極致享受。', geoKey:'hirayu_mori' },
+    { d:7, title:'飛驒古川白壁土藏與鯉魚水渠', text:'相較高山的熱鬧，古川保留了沉穩的白牆倉庫與瀨戶川木匠街廓，也是動畫電影《你的名字》取材的經典車站天橋原型。', geoKey:'hida_furukawa' },
+    { d:7, title:'金山站：名古屋第三大都心與 8 線共構秘訣', text:'金山站整合 JR、名鐵與市營地下鐵共 8 條線路，入住名古屋金山酒店往熱田神宮僅 1 站、搭名鐵直奔中部機場更省時省錢。', geoKey:'kanayama' },
+    { d:8, title:'熱田神宮與日本三大神器「草薙神劍」', text:'供奉三神器之一草薙劍（不公開本體），1,900 年歷史的森林覆蓋近 6 萬坪，社內樹齡逾千年的大楠神木深受敬仰。', geoKey:'atsuta' },
     { d:8, title:'岐阜金華山與織田信長「天下布武」起點', text:'1567 年織田信長攻下稻葉山城後改名「岐阜」並推行樂市樂座自由商業，山頂天守可遠眺長良川與川原町古老魚燈街屋。', geoKey:'kinkazan' },
     { d:8, title:'大須三輪神社與大須觀音庶民天堂', text:'從江戶時代門前町發展出的大須融合傳統寺社與次文化電器古著，一旁的三輪神社以「結緣幸福兔」聞名但 17:00 即關門。', geoKey:'miwa_shrine' }
   ],
 
   BUDGET_DEFAULTS: [
     { id:'b_flight', cat:'預付機票', name:'台北 ⇄ 名古屋來回機票（含23kg託運）', jpy:58600, prepaid:true },
-    { id:'b_h_nagoya', cat:'住宿費用', name:'名站大本營 5 晚（¥12,000 × 5）', jpy:60000, prepaid:false },
-    { id:'b_h_tower', cat:'住宿費用', name:'THE TOWER HOTEL NAGOYA 1 晚（週一）', jpy:81400, prepaid:false },
-    { id:'b_h_taka', cat:'住宿費用', name:'Hotel and Spa Gift TAKAYAMA 2 晚', jpy:30000, prepaid:false },
+    { id:'b_h_nikko', cat:'住宿費用', name:'Nikko Style Nagoya 3 晚（2/20–2/23 已訂）', jpy:36000, prepaid:false },
+    { id:'b_h_tower', cat:'住宿費用', name:'THE TOWER HOTEL NAGOYA 1 晚（2/23–2/24 已訂）', jpy:81400, prepaid:false },
+    { id:'b_h_taka', cat:'住宿費用', name:'Hotel and Spa Gift TAKAYAMA 2 晚（2/24–2/26 已訂）', jpy:30000, prepaid:false },
+    { id:'b_h_kanayama', cat:'住宿費用', name:'名古屋金山酒店 2 晚（2/26–2/28 已訂）', jpy:24000, prepaid:false },
     { id:'b_esim', cat:'預付通訊保險', name:'9 日高速 eSIM ＋ 旅平險', jpy:12280, prepaid:true },
     { id:'b_pass', cat:'當地交通', name:'JR 東海飛驒 3 日自由乘車券', jpy:12370, prepaid:true },
     { id:'b_tr_other', cat:'當地交通', name:'機場 μ-SKY ＋ 犬山套票 ＋ 地下鐵等', jpy:9010, prepaid:false },
     { id:'b_ropeway', cat:'門票體驗', name:'新穗高纜車 ¥3,800 ＋ 名城/如庵/白鳥/岐阜', jpy:8460, prepaid:false },
     { id:'b_food_main', cat:'餐飲美食', name:'9 天正餐（蓬萊軒/味藏天国/豬排/拉麵）', jpy:34500, prepaid:false },
     { id:'b_food_snack', cat:'餐飲美食', name:'早餐喫茶・老街小吃・飲料清酒', jpy:11400, prepaid:false },
-    { id:'b_locker', cat:'寄物備用', name:'名站大型寄物櫃備案（3日）＋ 投幣洗衣', jpy:3000, prepaid:false },
+    { id:'b_locker', cat:'寄物備用', name:'名站大型寄物櫃（2/23–2/26 3日）＋ 投幣洗衣', jpy:3000, prepaid:false },
     { id:'b_shop', cat:'伴手禮必需品', name:'艾許奶油甜點 ＋ 機場蝦仙貝之里 ＋ 藥妝補貨', jpy:10000, prepaid:false },
     { id:'b_misc', cat:'零用預備', name:'御守・賽錢・平湯泡湯雜支', jpy:2500, prepaid:false }
   ],
 
   JP_CARDS: [
-    { id:'jp1', cat:'交通劃位', zh:'請給我 JR 飛驒地區自由乘車券，並預約 2/23 去高山的左側 A 席。', ja:'飛騨（ひだ）エリアフリーきっぷを1枚（いちまい）お願いします。2月23日の特急（とっきゅう）ひだは進行方向左側（しんこうほうこうひだりがわ）のA席（えーせき）をお願いします。', ro:'Hida eria furii kippu o ichimai onegai shimasu. Hidarigawa no A-seki o onegai shimasu.' },
-    { id:'jp2', cat:'住宿寄放', zh:'我是 {SURNAME}，2/25 還會回來續住，請問 2/23–25 這兩天可以寄放大行李箱嗎？', ja:'{SURNAME}と申（もう）します。2月25日（にがつにじゅうごにち）にまた戻（もど）って泊（と）まりますが、23日から25日まで大（おお）きいスーツケースを預（あず）かってもらえますか？', ro:'{SURNAME} to moushimasu. Ookii suutsukeesu o azukatte moraemasu ka?' },
+    { id:'jp1', cat:'交通劃位', zh:'請給我 JR 飛驒地區自由乘車券，並預約 2/24 去高山的左側 A 席。', ja:'飛騨（ひだ）エリアフリーきっぷを1枚（いちまい）お願いします。2月24日の特急（とっきゅう）ひだは進行方向左側（しんこうほうこうひだりがわ）のA席（えーせき）をお願いします。', ro:'Hida eria furii kippu o ichimai onegai shimasu. Hidarigawa no A-seki o onegai shimasu.' },
+    { id:'jp2', cat:'住宿寄放', zh:'我是 {SURNAME}，今天辦理入住/退房，請問可以暫時寄放行李嗎？', ja:'{SURNAME}と申（もう）します。本日（ほんじつ）チェックイン／チェックアウトですが、荷物（にもつ）を預（あず）かってもらえますか？', ro:'{SURNAME} to moushimasu. Nimotsu o azukatte moraemasu ka?' },
     { id:'jp3', cat:'名鐵購票', zh:'請給我犬山城下町套票 1 份，以及前往名古屋的 μ-SKY 特別車廂券。', ja:'犬山城下町（いぬやまじょうかまち）きっぷを1枚と、名鉄（めいてつ）ミューチケットを1枚お願いします。', ro:'Inuyama joukamachi kippu to myuu-chiketto o onegai shimasu.' },
     { id:'jp4', cat:'餐廳候位', zh:'不好意思，我是一位用餐，請問現在需要等多久？可以用信用卡嗎？', ja:'すみません、一人（ひとり）です。今（いま）どのくらい待（ま）ちますか？クレジットカードは使（つか）えますか？', ro:'Sumimasen, hitori desu. Kurejitto kaado wa tsukaemasu ka?' },
     { id:'jp5', cat:'點餐慶生', zh:'請問有推薦的 A5 飛驒牛拚盤嗎？今天是我的生日，請給我冰水與一份這個。', ja:'おすすめのA5飛騨牛（ひだぎゅう）盛り合わせ（もりあわせ）はありますか？今日（きょう）は誕生日（たんじょうび）です。お冷（ひや）とこれを1つください。', ro:'Osusume no A5 Hidagyuu moriawase wa arimasu ka? Kyou wa tanjoubi desu.' },
@@ -1504,8 +1482,8 @@ window.TRIP_DATA = {
 
   WARNINGS: [
     '休館日鐵律：名古屋「豐田產業技術紀念館」與「則武之森」皆週一公休（D3 專攻名古屋城與德川，完美避開）；常滑「INAX 博物館」週三休館（D9 為週日全開）。',
-    '高島屋甜點與人潮：高島屋 1F 艾許奶油排在 D6 週四晚上平日順路買最輕鬆；大須「三輪神社」17:00 關門，D8 務必 15:40 第一站先衝。',
-    '新穗高纜車（D5）：強風或暴雪隨時停駛，出發前於分頁 3 標記確認，若停駛立即切換 Plan B（平湯泡湯＋飛驒大鍾乳洞 或 JR 免費南下下呂）。',
+    '寄物櫃期限鐵律：2/23 上午從 Nikko Style 退房後將大行李鎖進 JR 名古屋站大型寄物櫃，2/26 下午返站領出，剛好符合車站 3 天寄物期限！',
+    '新穗高纜車（D6）：強風或暴雪隨時停駛，出發前於分頁 3 標記確認，若停駛立即切換 Plan B（平湯泡湯＋飛驒大鍾乳洞 或 JR 免費南下下呂）。',
     '新鈔相容提醒：部分地方神社抽籤、老街扭蛋機或投幣洗烘衣機尚未支援 2024 年版日圓新鈔，請多保留 100 円與 500 円硬幣。',
     '吃飯時間避峰：矢場とん、味蔵天国、蓬萊軒建議 17:00 前或避開正午 12:00 餐期，免耗時排隊。',
     '藥妝採買節奏：名古屋藥妝店看到合理價格直接下手，勿連跑三家比價浪費體力與旅遊時間。',
@@ -1514,7 +1492,7 @@ window.TRIP_DATA = {
 
   CHECKLIST_GROUPS: [
     { title:'📄 證件・金融＆通訊（11 項）', items:[
-      '護照正本（效期須 6 個月以上）','Visit Japan Web 截圖＋手機桌面捷徑','機票電子行程單＋訂房確認信（已存本機訂位盒）',
+      '護照正本（效期須 6 個月以上）','Visit Japan Web 截圖＋手機桌面捷徑','機票電子行程單＋4 間實訂飯店確認信（已存本機訂位盒）',
       '實體信用卡 × 2 張（記好掛失電話於分頁 11）','日圓現金 ¥35,000（含大量千圓鈔與百圓硬幣）','實體 manaca 交通卡',
       '台灣電支 App（全支付 / 街口 / 玉山已開通海外 PayPay）','9 日高速 eSIM（抵達前先掃描設定）','透明夾鏈袋（專門收納 2026/11 新制退稅單據）',
       '原子筆 1 支（寫備用入境卡與明信片）','本手冊離線書籤／加入手機主畫面'
@@ -1526,8 +1504,8 @@ window.TRIP_DATA = {
     ]},
     { title:'🔌 3C 電源＆攝影配件（8 項）', items:[
       '10,000mAh 以上行動電源（務必隨身手提，低溫耗電快）','Type-C 快充線與多孔豆腐頭','備用手機／攝影機電池',
-      '手機防寒掛繩（山頂拍照防手滑落雪）','摺疊輕便購物袋（裝蝦仙貝與超市戰利品）','小型過夜包（D3 鐵塔、D4–6 高山 3 天 2 夜用）',
-      '行李秤（回程前量測免超重）','TSA 海關鎖與大行李綁帶（名站寄放安心）'
+      '手機防寒掛繩（山頂拍照防手滑落雪）','摺疊輕便購物袋（裝蝦仙貝與超市戰利品）','過夜後背包（2/23–2/26 鐵塔 1 晚＋高山 2 晚用）',
+      '行李秤（回程前量測免超重）','TSA 海關鎖與大行李綁帶（名站寄物櫃寄放安心）'
     ]},
     { title:'💊 個人醫藥＆防寒雜貨（7 項）', items:[
       '貼式＆手握式暖暖包 × 10 包','高保濕護唇膏、護手霜與乳液（日本乾冷必備）','常備感冒藥、腸胃藥與止痛藥',
@@ -1537,11 +1515,11 @@ window.TRIP_DATA = {
 
   BOOKING_DEFAULTS: [
     { id:'bk1', title:'去程 / 回程航班（NGO）', code:'BR / CI / JX（待填訂位代號）', note:'提醒：預留 3.5 小時逛機場 4F 美食伴手禮並辦海關退稅', status:'待確認' },
-    { id:'bk2', title:'名站大本營飯店（5 晚）', code:'2/20–2/22 & 2/25–2/28', note:'Check-in 時先問好 D4–D6 寄放大行李', status:'已規劃' },
-    { id:'bk3', title:'THE TOWER HOTEL NAGOYA', code:'2/22（週一平日入住）', note:'入口位鐵塔南側，帶過夜包入住', status:'待確認' },
-    { id:'bk4', title:'Hotel and Spa Gift TAKAYAMA', code:'2/23–2/25（連住 2 晚）', note:'距高山站步行 5 分，含 2/24 🎂生日夜', status:'已規劃' },
-    { id:'bk5', title:'JR 東海飛驒 3 日自由乘車券', code:'抵達 D1 於 JR 人工窗口購票', note:'劃位 D4 去程左側 A 席、D6 回程', status:'現場購票' },
-    { id:'bk6', title:'名鐵 μ-SKY 機場特急', code:'D1 入境 / D9 離境現場或預購', note:'特別車票 ¥450 需加購', status:'現場購票' },
+    { id:'bk2', title:'Nikko Style Nagoya（3 晚）', code:'2027/02/20 – 02/23（已預訂）', note:'名站／國際中心站旁，步行 3 分即達 KAKO 花車本店', status:'已預訂' },
+    { id:'bk3', title:'THE TOWER HOTEL NAGOYA（1 晚）', code:'2027/02/23 – 02/24（已預訂）', note:'入口位鐵塔南側，大行李鎖名站寄物櫃帶過夜包入住', status:'已預訂' },
+    { id:'bk4', title:'Hotel and Spa Gift TAKAYAMA（2 晚）', code:'2027/02/24 – 02/26（已預訂）', note:'距高山站步行 5 分，含 2/24 🎂生日夜＋頂樓露天溫泉', status:'已預訂' },
+    { id:'bk5', title:'名古屋金山酒店（2 晚）', code:'2027/02/26 – 02/28（已預訂）', note:'金山 8 線樞紐，往熱田神宮 1 站、直搭名鐵赴機場超順路', status:'已預訂' },
+    { id:'bk6', title:'JR 東海飛驒 3 日自由乘車券', code:'抵達 D1 於 JR 人工窗口購票', note:'劃位 2/24 去程左側 A 席、2/26 回程', status:'現場購票' },
     { id:'bk7', title:'Visit Japan Web (VJW)', code:'出發前 1 週完成登錄截圖', note:'出入境通關＋2026/11 退稅端末用', status:'待辦理' },
     { id:'bk8', title:'海外旅平險＋不便險保單', code:'含大雪班機延誤與雪地醫療', note:'保單號與急難專線填入下方 SOS 槽', status:'待確認' }
   ],
@@ -1570,7 +1548,6 @@ window.TRIP_DATA = {
 
 const TRIP = window.TRIP_DATA;
 
-/* -------------------- 1. 安全降級儲存 LS (localStorage + 記憶體備援) -------------------- */
 const memStore = {};
 const LS = {
   get(k, fallback) {
@@ -1603,8 +1580,7 @@ function safeRun(fn) {
   try { return fn(); } catch (err) { console.error('[NG2027]', err); }
 }
 
-/* -------------------- 2. IndexedDB 照片儲存 + 純 JS CRC32 / ZIP 打包器 -------------------- */
-let photoCache = []; // { id, spotId, ts, dataUrl }
+let photoCache = [];
 const PhotoDB = {
   db: null,
   open() {
@@ -1655,7 +1631,6 @@ const PhotoDB = {
   }
 };
 
-/* 純 JS CRC32 與無外部套件 Store-mode ZIP 產生器 */
 const CRC_TABLE = (() => {
   const t = new Uint32Array(256);
   for (let i = 0; i < 256; i++) {
@@ -1696,7 +1671,7 @@ function buildZipBlob(files) {
     lv.setUint32(0, 0x04034b50, true);
     lv.setUint16(4, 20, true);
     lv.setUint16(6, 0x0800, true);
-    lv.setUint16(8, 0, true); // Store mode
+    lv.setUint16(8, 0, true);
     lv.setUint16(10, 0, true);
     lv.setUint16(12, 0, true);
     lv.setUint32(14, sum, true);
@@ -1748,12 +1723,12 @@ function buildZipBlob(files) {
   return new Blob([...localParts, ...centralParts, eocd], { type: 'application/zip' });
 }
 
-/* -------------------- 3. 應用程式狀態 (STATE) -------------------- */
+/* -------------------- 3. 實訂 4 段住宿甘特圖預設資料 -------------------- */
 const DEFAULT_HOTEL_STAYS = [
-  { id:'st_n1', name:'名站大本營（前半段）', start:1, end:2, rate:12000, geoKey:'meitetsu_nagoya', color:'c-nagoya', url:'https://www.viainn.com/nagoya-t/', note:'西口步行 5 分即達新幹線口與 24H MaxValu 超市，退房前洽詢寄放大行李。' },
-  { id:'st_tw', name:'THE TOWER HOTEL NAGOYA', start:3, end:3, rate:81400, geoKey:'sakae_tower', color:'c-tower', url:'https://thetowerhotel.jp/', note:'週一平日特選入住省逾 NT$4,000，帶輕便過夜包入住登錄文化財鐵塔。' },
-  { id:'st_tk', name:'Hotel and Spa Gift TAKAYAMA', start:4, end:5, rate:15000, geoKey:'takayama_st', color:'c-takayama', url:'https://www.gift-takayama.com/', note:'距高山站步行 5 分，頂樓天然溫泉露天風呂，含 2/24 🎂生日夜。' },
-  { id:'st_n2', name:'名站大本營（後半段）', start:6, end:8, rate:12000, geoKey:'meitetsu_nagoya', color:'c-nagoya', url:'https://www.viainn.com/nagoya-t/', note:'領回寄放大行李續住 3 晚，方便往返熱田神宮、岐阜與機場 μ-SKY。' }
+  { id:'st_nikko', name:'Nikko Style Nagoya', start:1, end:3, rate:12000, geoKey:'nikko_style', color:'c-nagoya', url:'https://nagoya.nikkostyle.jp/', note:'2/20–2/23 連住 3 晚（已預訂），步行 3 分達 KAKO 花車本店，2/23 上午退房將大行李鎖進名站大型寄物櫃。' },
+  { id:'st_tw', name:'THE TOWER HOTEL NAGOYA', start:4, end:4, rate:81400, geoKey:'sakae_tower', color:'c-tower', url:'https://thetowerhotel.jp/', note:'2/23–2/24 入住 1 晚（已預訂），入口位於鐵塔南側，帶輕便過夜包入住登錄文化財鐵塔。' },
+  { id:'st_tk', name:'Hotel and Spa Gift TAKAYAMA', start:5, end:6, rate:15000, geoKey:'takayama_st', color:'c-takayama', url:'https://www.gift-takayama.com/', note:'2/24–2/26 連住 2 晚（已預訂），含 2/24 🎂生日夜與 2/25 新穗高雪山日，頂樓附天然露天溫泉。' },
+  { id:'st_kn', name:'名古屋金山酒店', start:7, end:8, rate:12000, geoKey:'kanayama', color:'c-kanayama', url:'https://www.kanayama-hotel.co.jp/', note:'2/26–2/28 連住最後 2 晚（已預訂），金山 8 線共構樞紐，往熱田神宮 1 站、直搭名鐵赴機場超順路。' }
 ];
 
 const STATE = {
@@ -1846,17 +1821,17 @@ function buildGoogleMapsPlaceUrl(name, lat, lng) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(name)}`;
 }
 
-/* -------------------- 5. 雙面板 SVG 地圖引擎（規劃版 + V8.7 實際足跡動態投影版） -------------------- */
+/* -------------------- 5. 雙面板 SVG 地圖引擎 -------------------- */
 function buildTripMapSvg(prefix) {
   const pts = [
-    { d:1, x:240, y:365, cx:595, cy:240, lbl:'D1 名站' },
+    { d:1, x:240, y:365, cx:608, cy:248, lbl:'D1 Nikko Style' },
     { d:2, x:258, y:315, cx:null, cy:null, lbl:'D2 犬山' },
-    { d:3, x:248, y:360, cx:685, cy:238, lbl:'D3 鐵塔' },
-    { d:4, x:325, y:155, cx:null, cy:null, lbl:'D4 高山' },
-    { d:5, x:398, y:118, cx:null, cy:null, lbl:'D5 🎂新穗高', pulse:true },
-    { d:6, x:305, y:125, cx:598, cy:242, lbl:'D6 古川→艾許' },
-    { d:7, x:242, y:385, cx:670, cy:370, lbl:'D7 熱田/金山' },
-    { d:8, x:220, y:305, cx:668, cy:276, lbl:'D8 岐阜→三輪/大須' },
+    { d:3, x:248, y:360, cx:655, cy:155, lbl:'D3 名古屋城' },
+    { d:4, x:242, y:352, cx:685, cy:238, lbl:'D4 鐵塔飯店' },
+    { d:5, x:325, y:155, cx:null, cy:null, lbl:'D5 🎂高山慶生', pulse:true },
+    { d:6, x:398, y:118, cx:null, cy:null, lbl:'D6 新穗高雪山' },
+    { d:7, x:305, y:125, cx:668, cy:334, lbl:'D7 古川→金山宿' },
+    { d:8, x:220, y:305, cx:670, cy:378, lbl:'D8 熱田/岐阜/大須' },
     { d:9, x:212, y:438, cx:null, cy:null, lbl:'D9 NGO/常滑' }
   ];
   let nodesHtml = '';
@@ -1885,7 +1860,7 @@ function buildTripMapSvg(prefix) {
     <rect x="12" y="16" width="434" height="498" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
     <rect x="458" y="16" width="410" height="498" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
     <text x="24" y="36" font-size="12" font-weight="700" fill="var(--primary)">廣域 1:1 規劃路線（NGO ⇄ 名古屋 ⇄ 飛驒新穗高）</text>
-    <text x="470" y="36" font-size="12" font-weight="700" fill="var(--primary)">名古屋市區 14× 放大圖（名站・榮・大須・金山・熱田）</text>
+    <text x="470" y="36" font-size="12" font-weight="700" fill="var(--primary)">名古屋市區 14× 放大圖（Nikko・榮鐵塔・金山酒店・熱田）</text>
     <path d="M12,410 Q140,390 220,455 L260,514 L12,514 Z" fill="var(--primary-container)" opacity="0.7"/>
     <text x="58" y="476" font-size="11" fill="var(--primary)" font-weight="700">伊勢灣</text>
     <polygon points="350,95 385,48 422,95" fill="var(--surface-container-high)" stroke="var(--outline)"/>
@@ -1902,11 +1877,10 @@ function buildTripMapSvg(prefix) {
     <text x="675" y="380" text-anchor="middle" font-size="10" fill="var(--secondary)" font-weight="700">熱田神宮森</text>
     <line x1="560" y1="240" x2="770" y2="240" stroke="var(--outline)" stroke-width="3" opacity="0.6"/>
     <line x1="670" y1="145" x2="670" y2="410" stroke="var(--secondary)" stroke-width="2" stroke-dasharray="5 4"/>
-    <text x="580" y="264" font-size="10" fill="var(--on-surface-variant)">名站樞紐・高島屋</text>
+    <text x="580" y="268" font-size="10" fill="var(--on-surface-variant)">Nikko Style・名站</text>
     <text x="688" y="256" font-size="10" fill="var(--on-surface-variant)">榮鐵塔・綠洲21</text>
     <text x="676" y="294" font-size="10" fill="var(--accent-vermilion)" font-weight="700">三輪神社・大須</text>
-    <text x="674" y="346" font-size="10" fill="var(--primary)" font-weight="700">金山 8 線樞紐</text>
-    <!-- 比例尺 -->
+    <text x="674" y="342" font-size="10" fill="var(--primary)" font-weight="700">名古屋金山酒店</text>
     <line x1="24" y1="504" x2="94" y2="504" stroke="var(--on-surface)" stroke-width="2"/>
     <text x="59" y="499" text-anchor="middle" font-size="9" fill="var(--on-surface)">20 km</text>
     <line x1="780" y1="504" x2="850" y2="504" stroke="var(--on-surface)" stroke-width="2"/>
@@ -1918,7 +1892,6 @@ function buildTripMapSvg(prefix) {
   </svg>`;
 }
 
-/* 7.3 雙面板地理投影公式 */
 function projectWide(lat, lng) {
   const x = 26 + ((lng - 136.55) / (137.75 - 136.55)) * (434 - 26);
   const y = 498 - ((lat - 34.78) / (36.38 - 34.78)) * (498 - 36);
@@ -2012,7 +1985,6 @@ function buildFootprintMapSvg(records, prefix) {
     <rect x="458" y="16" width="410" height="498" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
     <text x="24" y="34" font-size="11.5" font-weight="700" fill="var(--primary)">廣域實際軌跡（起點綠 → 中途藍染 → 最新朱紅）</text>
     <text x="470" y="34" font-size="11.5" font-weight="700" fill="var(--primary)">名古屋市區 14× 實際軌跡放大</text>
-    <!-- 地形與水系底紙 -->
     <path d="M12,415 Q140,395 220,460 L260,514 L12,514 Z" fill="var(--primary-container)" opacity="0.55"/>
     <path d="M210,330 Q260,260 325,155" fill="none" stroke="var(--primary-container)" stroke-width="4" opacity="0.8"/>
     <polygon points="350,95 385,48 422,95" fill="var(--surface-container-high)" stroke="var(--outline-variant)"/>
@@ -2020,7 +1992,6 @@ function buildFootprintMapSvg(records, prefix) {
     <rect x="615" y="110" width="90" height="60" rx="6" fill="var(--primary-container)" opacity="0.45"/>
     <rect x="645" y="352" width="60" height="48" rx="6" fill="var(--primary-container)" opacity="0.45"/>
     <line x1="628" y1="90" x2="628" y2="450" stroke="var(--primary-container)" stroke-width="4" opacity="0.65"/>
-    <!-- 圖例 -->
     <text x="470" y="505" font-size="9.5" fill="var(--on-surface-variant)">實線：同日移動 ｜ 藍虛線：跨日銜接 ｜ 點擊圓點定位時間軸</text>
     ${drawTrack(widePts, prefix)}
     ${drawTrack(cityPts, prefix)}
@@ -2076,7 +2047,6 @@ function updateHeroKpis() {
   }
 }
 
-/* 天數切換精準定位捲動規格 */
 function scrollToDayPills() {
   const pills = document.getElementById('day-pills-bar');
   if (!pills) return;
@@ -2140,7 +2110,7 @@ function renderItinerary() {
   }
 
   const dObj = TRIP.DAYS.find(d => d.day === STATE.activeDay) || TRIP.DAYS[0];
-  const eventsToRender = (dObj.day === 5 && STATE.day5Mode === 'planB') ? TRIP.DAY5_PLAN_B.events : dObj.events;
+  const eventsToRender = (dObj.day === 6 && STATE.day5Mode === 'planB') ? TRIP.DAY5_PLAN_B.events : dObj.events;
   const tonightStay = dObj.day <= 8 ? getStayForNight(dObj.day) : null;
   const prevStay = dObj.day >= 2 ? getStayForNight(dObj.day - 1) : null;
 
@@ -2183,10 +2153,10 @@ function renderItinerary() {
       ${dObj.stations.map(st => `<a class="btn btn-sm" href="${buildStationUrl(st)}" target="_blank" rel="noopener noreferrer">🕒 ${esc(st)} ↗</a>`).join('')}
     </div>`;
 
-  if (dObj.day === 5) {
+  if (dObj.day === 6) {
     html += `<div class="card" style="margin-top:var(--space-sm);background:var(--surface-container)">
       <div class="topbar-group" style="justify-content:space-between">
-        <strong>🏔️ 2/24 生日特別企劃：雙軌應變模式</strong>
+        <strong>🏔️ 新穗高 2,156m 雪山日：雙軌應變模式</strong>
         <div class="topbar-group">
           <button type="button" class="pill ${STATE.day5Mode==='planA'?'active':''}" data-action="set-d5-mode" data-mode="planA">Plan A：新穗高 2,156m</button>
           <button type="button" class="pill vermilion ${STATE.day5Mode==='planB'?'active':''}" data-action="set-d5-mode" data-mode="planB">Plan B：強風停駛備案</button>
@@ -2230,7 +2200,7 @@ function renderItinerary() {
   host.innerHTML = html;
 }
 
-/* 7.4 & 7.5 實際足跡頁面渲染 */
+/* 實際足跡頁面渲染 */
 function buildGoogleMapsRouteUrl(ptsSlice) {
   if (ptsSlice.length === 1) {
     return buildGoogleMapsPlaceUrl(ptsSlice[0].name, ptsSlice[0].lat, ptsSlice[0].lng);
@@ -2276,7 +2246,6 @@ function renderFootprints() {
     fBar.innerHTML = html;
   }
 
-  /* Google Maps 自動 10 點分段真實路線外連 */
   const routeBox = document.getElementById('fp-gmaps-routes');
   if (routeBox) {
     if (!valid.length) {
@@ -2347,7 +2316,7 @@ function renderFootprints() {
 function populateFootprintPresetSelect() {
   const sel = document.getElementById('fp-preset');
   if (!sel) return;
-  let html = '<option value="">— 選取內建 35 景點或 27 美食快速補登 —</option><optgroup label="35 處行程景點">';
+  let html = '<option value="">— 選取內建 37 景點飯店或 27 美食快速補登 —</option><optgroup label="37 處行程景點與飯店">';
   Object.keys(TRIP.GEO).forEach(k => {
     const g = TRIP.GEO[k];
     html += `<option value="geo:${k}">${esc(g.n)} (${esc(g.area)})</option>`;
@@ -2392,7 +2361,7 @@ function renderTransport() {
   }
 }
 
-/* ==================== 防重疊甘特圖住宿時間軸引擎（支援滑鼠＆觸控拖曳） ==================== */
+/* ==================== 防重疊甘特圖住宿時間軸引擎 ==================== */
 const NIGHT_META = [
   { n:1, day:1, date:'2/20(六)' }, { n:2, day:2, date:'2/21(日)' },
   { n:3, day:3, date:'2/22(一)' }, { n:4, day:4, date:'2/23(二)' },
@@ -2408,7 +2377,6 @@ function getStayForNight(nightNum) {
   return STATE.hotelStays.find(s => nightNum >= s.start && nightNum <= s.end) || null;
 }
 
-/* 嚴格邊界鎖定或自動順延推擠演算法（保證 1..8 晚絕不重疊） */
 function resolveGanttChange(stays, targetId, nextStart, nextEnd, mode) {
   const list = sortStays(stays.map(s => ({ ...s })));
   const idx = list.findIndex(s => s.id === targetId);
@@ -2421,15 +2389,13 @@ function resolveGanttChange(stays, targetId, nextStart, nextEnd, mode) {
   if (mode === 'strict') {
     const minBound = idx > 0 ? list[idx - 1].end + 1 : 1;
     const maxBound = idx < list.length - 1 ? list[idx + 1].start - 1 : 8;
-    if (minBound > maxBound) return list; // 無可用縫隙則維持原狀
+    if (minBound > maxBound) return list;
 
     const orig = list[idx];
     if (s !== orig.start && e !== orig.end) {
-      // 整體平移：被左右相鄰住宿邊界嚴格夾住
       if (s < minBound) { s = minBound; e = s + span; }
       if (e > maxBound) { e = maxBound; s = e - span; }
     } else {
-      // 單邊縮放：各自受限於相鄰住宿
       s = Math.max(minBound, Math.min(s, e));
       e = Math.min(maxBound, Math.max(s, e));
     }
@@ -2438,11 +2404,9 @@ function resolveGanttChange(stays, targetId, nextStart, nextEnd, mode) {
     return sortStays(list);
   }
 
-  /* 自動順延推擠模式 (push)：向後推擠右側區間，若撞底則自動壓縮或向前連鎖推擠 */
   list[idx].start = s;
   list[idx].end = e;
 
-  // 向右連鎖順延推擠
   for (let i = idx + 1; i < list.length; i++) {
     const prev = list[i - 1];
     const cur = list[i];
@@ -2453,7 +2417,6 @@ function resolveGanttChange(stays, targetId, nextStart, nextEnd, mode) {
         cur.start = ns;
         cur.end = Math.min(8, ns + curSpan);
       } else {
-        // 觸及第 8 晚邊界，回頭壓縮前一段保留至少 1 晚空間
         cur.start = 8;
         cur.end = 8;
         for (let k = i - 1; k >= idx; k--) {
@@ -2466,7 +2429,6 @@ function resolveGanttChange(stays, targetId, nextStart, nextEnd, mode) {
     }
   }
 
-  // 向左連鎖推擠（若向左移動或擴張撞到左側住宿）
   for (let i = idx - 1; i >= 0; i--) {
     const next = list[i + 1];
     const cur = list[i];
@@ -2513,7 +2475,6 @@ function renderHotels() {
   if (mStrict) mStrict.classList.toggle('active', STATE.ganttMode === 'strict');
   if (mPush) mPush.classList.toggle('active', STATE.ganttMode === 'push');
 
-  /* 繪製 8 晚防重疊甘特圖 */
   const gWrap = document.getElementById('hotel-gantt-wrap');
   if (gWrap) {
     const headerCells = NIGHT_META.map(m => `<div class="gantt-col-head"><strong>N${m.n} (D${m.day}晚)</strong><span>${m.date}</span></div>`).join('');
@@ -2546,34 +2507,32 @@ function renderHotels() {
     }).join('');
 
     gWrap.innerHTML = `<div class="gantt-board">
-      <div class="gantt-header"><div class="gantt-col-head"><strong>住宿區間</strong><span>共 8 晚</span></div>${headerCells}</div>
+      <div class="gantt-header"><div class="gantt-col-head"><strong>實訂住宿區間</strong><span>共 8 晚</span></div>${headerCells}</div>
       ${rowsHtml || '<p style="padding:8px">目前無住宿區間，請由下方新增。</p>'}
       <div class="gantt-gap-strip"><div style="font-size:0.75rem;font-weight:700;color:var(--on-surface-variant);display:flex;align-items:center">每日過夜狀態：</div>${nightStatusCells}</div>
     </div>`;
   }
 
-  /* 智慧偵測高山遠征天數與大行李寄放策略 */
   const takaStays = STATE.hotelStays.filter(s => s.geoKey === 'takayama_st' || s.name.includes('高山') || s.name.includes('TAKAYAMA'));
   const takaNights = takaStays.reduce((s, it) => s + (it.end - it.start + 1), 0);
   const adviceTag = document.getElementById('gantt-luggage-advice');
   const banner = document.getElementById('hotel-strategy-banner');
   if (adviceTag) {
     adviceTag.textContent = takaNights > 0
-      ? `🧳 高山連住 ${takaNights} 晚（${takaNights + 1} 天 ${takaNights} 夜輕裝遠征）`
+      ? `🧳 高山連住 ${takaNights} 晚（2/23–2/26 鐵塔＋高山共 3 晚大行李鎖名站）`
       : '🧳 全程平地樞紐移動・無高山換宿';
   }
   if (banner) {
-    banner.innerHTML = takaNights > 0
-      ? `<strong>🧳 高山 ${takaNights + 1} 天 ${takaNights} 夜輕裝遠征策略（依甘特圖即時連動）：</strong>
-         只背輕裝過夜包上高山！大行李優先洽詢名站續住飯店（VIA INN 名古屋站前椿町 / 里士滿新幹線口）免費寄放，備案鎖進 JR 名古屋站大型寄物櫃（每日 ¥800，${takaNights + 1} 天約 ¥${((takaNights + 1) * 800).toLocaleString()}）。`
-      : `<strong>🏨 當前住宿配置提示：</strong>目前甘特圖未安排高山過夜區間；若需遠征新穗高 2,156m，建議於 N4–N5 拖曳或新增高山溫泉住宿。`;
+    banner.innerHTML = `<strong>🧳 實訂 4 段住宿行李無縫接力策略（2/20–2/28）：</strong>
+      ① <strong>2/20–2/23（N1–N3）</strong>入住 <strong>Nikko Style Nagoya</strong> 3 晚；
+      ② <strong>2/23 上午退房</strong>後將大行李鎖進 <strong>JR 名古屋站大型寄物櫃（2/23–2/26 剛好 3 天期限內｜約 ¥2,400）</strong>，只背過夜包先住 <strong>THE TOWER HOTEL NAGOYA（2/23–2/24）</strong>，隔天直接北上連住 <strong>Hotel and Spa Gift TAKAYAMA（2/24–2/26）</strong>；
+      ③ <strong>2/26 下午返抵名古屋站</strong>領回大行李箱，搭 JR/名鐵 1 站入住 <strong>名古屋金山酒店（2/26–2/28）</strong> 2 晚，最後一天直接從金山站搭名鐵赴中部機場！`;
   }
 
-  /* 住宿明細卡片（可直接調整每晚單價、跳轉當日行程或刪除區間） */
   const hg = document.getElementById('hotels-grid');
   if (!hg) return;
   hg.innerHTML = STATE.hotelStays.map(h => {
-    const g = TRIP.GEO[h.geoKey] || TRIP.GEO.meitetsu_nagoya;
+    const g = TRIP.GEO[h.geoKey] || TRIP.GEO.nikko_style;
     const nights = h.end - h.start + 1;
     const subTotal = nights * (Number(h.rate) || 0);
     const dStart = TRIP.DAYS[h.start - 1];
@@ -2605,7 +2564,6 @@ function renderHotels() {
   }).join('');
 }
 
-/* Pointer Events 統一支援滑鼠與觸控拖曳甘特圖色條與左右邊界把手 */
 let ganttDrag = null;
 document.addEventListener('pointerdown', (e) => {
   const handle = e.target.closest('.gantt-handle');
@@ -2880,7 +2838,6 @@ function renderTaxAndSamsung() {
   if (sg) sg.innerHTML = TRIP.SAMSUNG_PAY_RULES.map(r => `<div class="card"><h4 style="margin:0 0 6px;font-family:var(--font-headline);color:var(--primary)">${esc(r.title)}</h4><p style="margin:0;font-size:0.88rem">${esc(r.desc)}</p></div>`).join('');
 }
 
-/* Open-Meteo JMA 5 大樞紐即時氣象（8 秒逾時 + 30 分鐘快取 + 離線降級） */
 let liveWxMap = {};
 async function fetchJmaWeather(force) {
   const stTag = document.getElementById('wx-status-tag');
@@ -2923,7 +2880,7 @@ function renderWeatherAndChecklist() {
   const alertBox = document.getElementById('wx-alert-box');
   if (alertBox) {
     alertBox.innerHTML = STATE.wxScen === 'wind' ? `<div class="card" style="border:2px solid var(--accent-vermilion);background:var(--surface-container-low)">
-      <strong style="color:var(--accent-vermilion)">🚨 高山強風警戒：新穗高雙層纜車極可能停駛！</strong> 請切換至「9日行程＆地圖」Day 5 的 <strong>Plan B</strong>（平湯泡湯＋飛驒大鍾乳洞 或 JR 免費南下下呂溫泉）。
+      <strong style="color:var(--accent-vermilion)">🚨 高山強風警戒：新穗高雙層纜車極可能停駛！</strong> 請切換至「9日行程＆地圖」Day 6 的 <strong>Plan B</strong>（平湯泡湯＋飛驒大鍾乳洞 或 JR 免費南下下呂溫泉）。
     </div>` : '';
   }
   const wg = document.getElementById('wx-hubs-grid');
@@ -2969,7 +2926,7 @@ function renderToolkit() {
   if (bg) {
     bg.innerHTML = STATE.bookings.map(b => `<div class="card">
       <div class="topbar-group" style="justify-content:space-between">
-        <span class="tag" id="bk-st-${esc(b.id)}">${esc(b.status)}</span>
+        <span class="tag ${b.status==='已預訂'?'tag-green':''}" id="bk-st-${esc(b.id)}">${esc(b.status)}</span>
         <button type="button" class="btn btn-sm btn-red" data-action="bk-del" data-id="${esc(b.id)}">刪除</button>
       </div>
       <div class="field" style="margin-top:6px"><label>項目名稱</label><input type="text" class="bk-input" data-id="${esc(b.id)}" data-field="title" value="${esc(b.title)}"></div>
@@ -3044,6 +3001,11 @@ function runGlobalSearch(q) {
       res.push(`<div class="card" style="padding:10px"><span class="tag">D${d.day} 行程</span> <strong>${esc(ev.title)}</strong><p style="margin:4px 0;font-size:0.84rem">${esc(ev.desc)}</p><button type="button" class="btn btn-sm" data-action="search-jump-day" data-day="${d.day}">跳至 D${d.day} →</button></div>`);
     }
   }));
+  STATE.hotelStays.forEach(st => {
+    if ((st.name + (st.note||'')).toLowerCase().includes(kw)) {
+      res.push(`<div class="card" style="padding:10px"><span class="tag tag-green">已訂住宿 N${st.start}–N${st.end}</span> <strong>${esc(st.name)}</strong><p style="margin:4px 0;font-size:0.84rem">${esc(st.note||'')}</p></div>`);
+    }
+  });
   STATE.footprints.forEach(fp => {
     if ((fp.name + (fp.note||'') + fp.category).toLowerCase().includes(kw)) {
       res.push(`<div class="card" style="padding:10px"><span class="tag tag-green">實際足跡 D${fp.day}</span> <strong>${esc(fp.name)}</strong> (${esc((fp.ts||'').replace('T',' '))})</div>`);
@@ -3078,7 +3040,7 @@ function openModal(id) {
   m.classList.add('open');
   if (id === 'calcModal') renderCalcModal();
   if (id === 'searchModal') {
-    const hTags = ['新穗高', '味藏天国', '蝦仙貝', '退稅', '三輪神社', '飛驒牛'];
+    const hTags = ['Nikko', '金山酒店', '新穗高', '味藏天国', '蝦仙貝', '三輪神社'];
     const ht = document.getElementById('search-hot-tags');
     if (ht) ht.innerHTML = hTags.map(t => `<button type="button" class="pill" data-action="search-hot" data-q="${t}">${t}</button>`).join('');
     const inp = document.getElementById('global-search-input');
@@ -3163,17 +3125,16 @@ document.addEventListener('click', (e) => safeRun(() => {
     STATE.hotelStays = JSON.parse(JSON.stringify(DEFAULT_HOTEL_STAYS));
     renderHotels();
     syncHotelToBudgetAndItinerary();
-    showToast('已還原預設 8 晚住宿甘特圖');
+    showToast('已還原實訂 4 段 8 晚住宿甘特圖');
   } else if (act === 'gantt-add-stay') {
     const nm = (document.getElementById('gt-new-name').value || '').trim();
     if (!nm) { showToast('請輸入住宿名稱'); return; }
     const st = Number(document.getElementById('gt-new-start').value) || 1;
     const len = Number(document.getElementById('gt-new-nights').value) || 1;
     const rate = Number(document.getElementById('gt-new-rate').value) || 12000;
-    const geoKey = document.getElementById('gt-new-geo').value || 'meitetsu_nagoya';
+    const geoKey = document.getElementById('gt-new-geo').value || 'nikko_style';
     const ed = Math.min(8, st + len - 1);
     const newId = 'st_' + Date.now();
-    // 嚴格模式下先檢查目標區間是否完全無空位
     if (STATE.ganttMode === 'strict') {
       const conflict = STATE.hotelStays.some(x => !(ed < x.start || st > x.end));
       if (conflict) {
@@ -3361,11 +3322,11 @@ document.addEventListener('click', (e) => safeRun(() => {
   } else if (act === 'fp-load-demo') {
     STATE.footprints = [
       { id:'fp_dm1', day:1, ts:'2027-02-20T13:45', name:'中部國際機場 (NGO)', category:'交通樞紐', lat:34.85842, lng:136.81242, source:'preset', spotId:null, note:'領實體 manaca 搭 μ-SKY' },
-      { id:'fp_dm2', day:1, ts:'2027-02-20T15:30', name:'JR 名古屋站人工窗口', category:'交通樞紐', lat:35.17092, lng:136.88154, source:'preset', spotId:null, note:'成功劃到飛驒號左側 A 席' },
-      { id:'fp_dm3', day:3, ts:'2027-02-22T15:10', name:'THE TOWER HOTEL NAGOYA', category:'住宿', lat:35.17228, lng:136.90833, source:'preset', spotId:null, note:'週一入住省超多' },
-      { id:'fp_dm4', day:4, ts:'2027-02-23T14:20', name:'飛驒高山上三之町老街', category:'景點', lat:36.14190, lng:137.25970, source:'preset', spotId:null, note:'炙燒飛驒牛握壽司超讚' },
-      { id:'fp_dm5', day:5, ts:'2027-02-24T10:15', name:'西穗高口展望台 (2,156m)', category:'景點', lat:36.28450, lng:137.58920, source:'preset', spotId:null, note:'🎂 生日晴空雪之迴廊絕景！' },
-      { id:'fp_dm6', day:8, ts:'2027-02-27T15:45', name:'三輪神社', category:'景點', lat:35.16180, lng:136.90490, source:'preset', spotId:null, note:'17:00 關門前順利參拜幸福兔' }
+      { id:'fp_dm2', day:1, ts:'2027-02-20T15:30', name:'Nikko Style Nagoya', category:'住宿', lat:35.16842, lng:136.89015, source:'preset', spotId:null, note:'連住 3 晚大本營 Check-in' },
+      { id:'fp_dm3', day:4, ts:'2027-02-23T15:10', name:'THE TOWER HOTEL NAGOYA', category:'住宿', lat:35.17228, lng:136.90833, source:'preset', spotId:null, note:'大行李寄名站帶過夜包入住' },
+      { id:'fp_dm4', day:5, ts:'2027-02-24T18:30', name:'味蔵天国（JA 全農直營）', category:'美食', lat:36.14220, lng:137.25080, source:'preset', spotId:null, note:'🎂 生日 A5 飛驒牛晚宴' },
+      { id:'fp_dm5', day:6, ts:'2027-02-25T10:30', name:'西穗高口展望台 (2,156m)', category:'景點', lat:36.28450, lng:137.58920, source:'preset', spotId:null, note:'雙層纜車雪之迴廊絕景！' },
+      { id:'fp_dm6', day:7, ts:'2027-02-26T20:00', name:'名古屋金山酒店', category:'住宿', lat:35.14306, lng:136.90066, source:'preset', spotId:null, note:'領回大行李入住金山 8 線樞紐' }
     ];
     STATE.fpFilterDay = 0;
     LS.set('ng2027_footprints', STATE.footprints);
@@ -3506,7 +3467,10 @@ document.addEventListener('click', (e) => safeRun(() => {
       b.status = seq[(seq.indexOf(b.status) + 1) % seq.length];
       LS.set('ng2027_bookings', STATE.bookings);
       const tagEl = document.getElementById('bk-st-' + b.id);
-      if (tagEl) tagEl.textContent = b.status;
+      if (tagEl) {
+        tagEl.textContent = b.status;
+        tagEl.className = 'tag ' + (b.status === '已預訂' ? 'tag-green' : '');
+      }
     }
   } else if (act === 'export-backup') {
     const items = {};
@@ -3543,7 +3507,6 @@ document.addEventListener('click', (e) => safeRun(() => {
   }
 }));
 
-/* 零跳焦點 Input 監聽 */
 document.addEventListener('input', (e) => safeRun(() => {
   const t = e.target;
   if (!t) return;
@@ -3599,7 +3562,7 @@ document.addEventListener('change', (e) => safeRun(() => {
     if (kind === 'geo' && TRIP.GEO[key]) {
       const g = TRIP.GEO[key];
       document.getElementById('fp-name').value = g.n;
-      document.getElementById('fp-cat').value = '景點';
+      document.getElementById('fp-cat').value = key.includes('hotel') || key.includes('nikko') || key.includes('tower') ? '住宿' : '景點';
       document.getElementById('fp-day').value = String(g.day || 1);
       document.getElementById('fp-lat').value = g.lat;
       document.getElementById('fp-lng').value = g.lng;
@@ -3674,7 +3637,6 @@ document.addEventListener('change', (e) => safeRun(() => {
         const parsed = JSON.parse(rd.result);
         const items = parsed.items || parsed;
         if (items && typeof items === 'object') {
-          /* 白名單驗證並向下相容匯入 V8.5 / V8.6 舊檔 */
           BACKUP_KEYS.forEach(k => {
             if (Object.prototype.hasOwnProperty.call(items, k)) {
               LS.set(k, items[k]);
@@ -3782,7 +3744,6 @@ function tickClock() {
 }
 
 async function init() {
-  /* 旅途中（2027-02-20 至 2027-02-28）自動切換當日行程 */
   const jst = getJstNow();
   const ymd = `${jst.getFullYear()}-${pad2(jst.getMonth()+1)}-${pad2(jst.getDate())}`;
   const todayMatch = TRIP.DAYS.find(d => d.date === ymd);
